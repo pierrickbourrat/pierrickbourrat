@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[A5] From Survivors to Replicators: Evolution by Natural Selection Revisited"
+title: "5. From Survivors to Replicators: Evolution by Natural Selection Revisited"
 authors:
 - admin
 - 

@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[BC4] Supernatural Beliefs and the Evolution of Cooperation"
+title: "4. Supernatural Beliefs and the Evolution of Cooperation"
 authors:
 - admin
 - Viciana, Hugo
