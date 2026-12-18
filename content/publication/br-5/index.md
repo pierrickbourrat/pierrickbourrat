@@ -49,7 +49,7 @@ publication_types: [book_review]
 publication: "_Philosophiques_, 51(1), pp. 271-274"
 publication_short: ""
 
-doi: ""
+doi: "10.7202/1117040ar"
 
 abstract: ""
 

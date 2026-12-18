@@ -47,7 +47,7 @@ publication_types: [book_section]
 publication: " In T. Heams, P. Huneman, G. Lecointre, & M. Silberstein (Eds.), _Handbook of Evolutionary Thinking in the Sciences_ (pp. 761–780)"
 publication_short: ""
 
-doi: ""
+doi: "10.1007/978-94-017-9014-7_36"
 
 abstract: ""
 

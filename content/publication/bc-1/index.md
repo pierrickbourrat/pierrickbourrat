@@ -47,7 +47,7 @@ publication_types: [book_section]
 publication: "In T. Heams, P. Huneman, G. Lecointre, & M. Silberstein (Eds.). _Les Mondes Darwiniens_ (pp. 1125–1258)"
 publication_short: ""
 
-doi: ""
+doi: "10.3917/edmat.heams.2011.02.1091"
 
 abstract: ""
 

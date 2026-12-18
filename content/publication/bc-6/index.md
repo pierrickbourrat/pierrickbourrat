@@ -46,7 +46,7 @@ publication_types: [book_section]
 publication: "In  Ågren, J. Arvid and Patten, Manus M. (Eds.), _The Paradox of the Organism: Adaptation and Internal Conflict_, Harvard University Press (pp. 32-52)"
 publication_short: ""
 
-doi: ""
+doi: "10.4159/9780674302068-003"
 
 abstract: ""
 

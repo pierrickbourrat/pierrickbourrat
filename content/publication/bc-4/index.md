@@ -47,7 +47,7 @@ publication_types: [book_section]
 publication: "In J. R. Liddle & T. K. Shackelford (Eds.), _The Oxford Handbook of Evolutionary Psychology and Religion_ (pp. 296–314)"
 publication_short: ""
 
-doi: ""
+doi: "10.1093/oxfordhb/9780199397747.013.23"
 
 abstract: ""
 

@@ -50,7 +50,7 @@ publication_types: [encyclopedia_article]
 publication: "In T. K. Shackelford & V. A. Weekes-Shackelford (Eds.), _Encyclopedia of Evolutionary Psychological Science_, Springer"
 publication_short: ""
 
-doi: ""
+doi: "10.1007/978-3-319-16999-6_1358-1"
 
 abstract: ""
 
