@@ -4,7 +4,7 @@
     <circle cx="50" cy="50" r="37.5" stroke-width="8.5"/>
     <circle cx="50" cy="50" r="23.5" stroke-width="7.5"/>
   </g>
-  <circle cx="42.5" cy="44.5" r="5.8" fill="#4ade80"/>
-  <circle cx="57.5" cy="44.5" r="5.8" fill="#60a5fa"/>
-  <circle cx="50" cy="58" r="5.8" fill="#fafafa"/>
+  <circle cx="42.64" cy="45.75" r="5.4" fill="#4ade80"/>
+  <circle cx="57.36" cy="45.75" r="5.4" fill="#60a5fa"/>
+  <circle cx="50.00" cy="58.50" r="5.4" fill="#fafafa"/>
 </svg>
