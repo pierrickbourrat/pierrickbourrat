@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Origins and evolution of religion from a Darwinian point of view: Synthesis of different theories"
+title: "[BC3] Origins and evolution of religion from a Darwinian point of view: Synthesis of different theories"
 authors:
 - admin
 - 

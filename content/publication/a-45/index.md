@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/ 
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "A coarse-graining account of individuality: how the emergence of individuals represents a summary of lower-level evolutionary processes?"
+title: "[A45] A coarse-graining account of individuality: how the emergence of individuals represents a summary of lower-level evolutionary processes?"
 authors:
  - admin
 

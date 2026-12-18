@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Levels of selection are artefacts of different fitness temporal measures"
+title: "[A8] Levels of selection are artefacts of different fitness temporal measures"
 authors:
 - admin
 - 

@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/ 
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "On the causal interpretation of heritability from a structural causal modeling perspective"
+title: "[A39] On the causal interpretation of heritability from a structural causal modeling perspective"
 authors:
  - Qiaoying Lu 
  - admin

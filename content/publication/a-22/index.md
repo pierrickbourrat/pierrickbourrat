@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Natural selection and the reference grain problem"
+title: "[A22] Natural selection and the reference grain problem"
 authors:
 - admin
 - 

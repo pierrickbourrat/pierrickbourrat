@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Function, persistence, and selection: Generalizing the selected-effect account of function adequately"
+title: "[A33] Function, persistence, and selection: Generalizing the selected-effect account of function adequately"
 authors:
 - admin
 - 

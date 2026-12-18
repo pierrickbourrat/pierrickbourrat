@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Beliefs about God, the Afterlife and Morality Support the Role of Supernatural Policing in Human Cooperation"
+title: "[A3] Beliefs about God, the Afterlife and Morality Support the Role of Supernatural Policing in Human Cooperation"
 authors:
 - Quentin D. Atkinson
 - admin

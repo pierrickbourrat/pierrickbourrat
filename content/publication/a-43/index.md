@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/ 
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "A Pricean formalization of Gaia"
+title: "[A43] A Pricean formalization of Gaia"
 authors:
  - admin
  

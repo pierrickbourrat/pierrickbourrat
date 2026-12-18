@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Is God an Adaptation? Essay Review on 'The Evolution of God,' by Robert Wright"
+title: "[A4] Is God an Adaptation? Essay Review on 'The Evolution of God,' by Robert Wright"
 authors:
 - Hugo Viciana
 - admin

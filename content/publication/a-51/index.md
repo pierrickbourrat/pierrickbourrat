@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/ 
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Moving past conventionalism about multilevel selection"
+title: "[A51] Moving past conventionalism about multilevel selection"
 authors:  
  - admin
 
@@ -14,7 +14,7 @@ authors:
 # - 
 # - "Corresponding author"
  
-date: 205-09-07T14:50:54+11:00
+date: 2025-09-07T14:50:54+11:00
 
 # Schedule page publish date (NOT publication's date).
 publishDate: 2025-10-10T23:28:48+10:00

@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/ 
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "A New Set of Criteria for Units of Selection"
+title: "[A48] A New Set of Criteria for Units of Selection"
 authors:  
  - admin
 

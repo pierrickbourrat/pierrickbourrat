@@ -1,5 +1,5 @@
 ---
-title: 'Individuality Through Ecology: Rethinking the Evolution of Complex Life From an Externalist Perspective'
+title: "[A57] Individuality Through Ecology: Rethinking the Evolution of Complex Life From an Externalist Perspective'
 authors:
 - admin
 - Peter Takacs

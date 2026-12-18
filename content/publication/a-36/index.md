@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Evolutionary Transitions in Individuality by Endogenization of Scaffolded Properties"
+title: "[A36] Evolutionary Transitions in Individuality by Endogenization of Scaffolded Properties"
 authors:
 - admin
 - 

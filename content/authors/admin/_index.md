@@ -15,7 +15,7 @@ last_name: Bourrat
 superuser: true
 
 # Role/position/tagline
-role: Senior Lecturer & DECRA Fellow
+role: Associate Professor
 
 # Highlight the author in author lists? (true/false)
 highlight_name: true
@@ -87,9 +87,9 @@ email: 'p.bourrat@gmail.com'
 highlight_name: true
 
 ---
-I am a Senior Lecturer and DECRA Fellow at Macquarie University, Sydney, Australia. I specialise in philosophy of biology. Together with Paul Griffiths, I head the [Theory and Method in Biosciences](https://tmbiosci.org/) group.
+I am an Associate Professor at Macquarie University, Sydney, Australia. I specialise in philosophy of biology. Together with Paul Griffiths, I head the [Theory and Method in Biosciences](https://tmbiosci.org/) group. I co-founded the [Sino-Australian Philosophy of Life Sciences Network (SAPoLSN)](https://sapolsn.com/) with Qiaoying Lu (Peking University) and Mingjung Zhang (Fudan University).
 
-From 2017 to 2020 I was a Macquarie University Research Fellow. I completed a PhD in philosophy of biology at the University of Sydney in 2015.
+Previously, I was a DECRA Fellow. From 2017 to 2020 I was a Macquarie University Research Fellow. I completed a PhD in philosophy of biology at the University of Sydney in 2015.
 
 My work focuses on core concepts of evolutionary theory, such as fitness and heritability, as well as evolutionary transitions in individuality.
 

@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Measuring Causal Invariance Formally"
+title: "[A31] Measuring Causal Invariance Formally"
 authors:
 - admin
 - 

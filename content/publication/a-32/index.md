@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "The Idea of Mismatch in Evolutionary Medicine"
+title: "[A32] The Idea of Mismatch in Evolutionary Medicine"
 authors:
 - admin
 - Paul Griffiths
@@ -10,7 +10,7 @@ authors:
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
  
-date: 2021-03-01T08:32:19+10:00
+date: 2024-03-01T08:32:19+10:00
 
 # Schedule page publish date (NOT publication's date).
 publishDate: 2022-05-30T23:28:48+10:00
@@ -41,7 +41,7 @@ publication_types:
 - article-journal
 
 # Publication name and optional abbreviated publication name.
-publication : "_British Journal for the Philosophy of Science_, 74(4), 921-946"
+publication : "_British Journal for the Philosophy of Science_, 75(4), 921-946"
 publication_short: ""
 
 doi: ""

@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "In what sense can there be evolution by natural selection without perfect inheritance?"
+title: "[A23] In what sense can there be evolution by natural selection without perfect inheritance?"
 authors:
 - admin
 - 

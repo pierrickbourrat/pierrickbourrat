@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "How to Read ‘Heritability’ in the Recipe Approach to Natural Selection"
+title: "[A6] How to Read ‘Heritability’ in the Recipe Approach to Natural Selection"
 authors:
 - admin
 - 

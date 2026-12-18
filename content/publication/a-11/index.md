@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Explaining Drift from a Deterministic Setting"
+title: "[A11] Explaining Drift from a Deterministic Setting"
 authors:
 - admin
 - 

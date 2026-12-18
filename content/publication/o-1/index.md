@@ -1,5 +1,5 @@
 ---
-title: "Testing More Specific Hypotheses and Going beyond Correlations in the Origins
+title: "[O1] Testing More Specific Hypotheses and Going beyond Correlations in the Origins
   and Evolution of Religious Beliefs. Comment on Ara Norenzayan's Book 'Big Gods:
   How Religion Transformed Cooperation and Conflict'"
 authors:

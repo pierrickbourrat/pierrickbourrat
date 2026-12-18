@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Causation and Single Nucleotide Polymorphism Heritability"
+title: "[A26] Causation and Single Nucleotide Polymorphism Heritability"
 authors:
 - admin
 - 

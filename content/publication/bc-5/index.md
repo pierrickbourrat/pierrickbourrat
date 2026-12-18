@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Division of labor and fitness decoupling in evolutionary transitions in individuality"
+title: "[BC5] Division of labor and fitness decoupling in evolutionary transitions in individuality"
 authors:
 - Guilhem Doulcier
 - Katrin Hammerschmidt

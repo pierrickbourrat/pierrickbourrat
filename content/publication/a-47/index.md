@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/ 
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Integrating evolutionary, developmental and physiological mismatch"
+title: "[A47] Integrating evolutionary, developmental and physiological mismatch"
 authors:  
  - Paul Griffiths
  - admin

@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Multispecies individuals"
+title: "[A16] Multispecies individuals"
 authors:
 - admin
 - Paul E. Griffiths

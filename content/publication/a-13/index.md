@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Why the missing heritability might not be in the DNA"
+title: "[A13] Why the missing heritability might not be in the DNA"
 authors:
 - admin
 - Qiaoying Lu

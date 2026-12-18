@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "In what sense can there be conflict between the levels of selection?"
+title: "[BC6] In what sense can there be conflict between the levels of selection?"
 authors:
 - admin
 
@@ -14,7 +14,7 @@ author_notes:
  - 
  - 
  
-date: 2025-11-001T08:32:19+10:00
+date: 2025-11-01T08:32:19+10:00
 
 # Schedule page publish date (NOT publication's date).
 publishDate: 2025-12-30T23:28:48+10:00

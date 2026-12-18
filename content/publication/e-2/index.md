@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Genetic Relatedness"
+title: "[E2] Genetic Relatedness"
 authors:
 - admin
 - 

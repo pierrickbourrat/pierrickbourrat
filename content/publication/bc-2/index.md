@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Small things, big consequences: Microbiological perspectives on biology"
+title: "[BC2] Small things, big consequences: Microbiological perspectives on biology"
 authors:
 - Michael J. Duncan  
 - admin

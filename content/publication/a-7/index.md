@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Distinguishing natural selection from other evolutionary processes in the evolution of altruism"
+title: "[A7] Distinguishing natural selection from other evolutionary processes in the evolution of altruism"
 authors:
 - admin
 - 

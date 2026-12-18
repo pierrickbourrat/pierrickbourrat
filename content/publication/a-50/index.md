@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/ 
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "Evolutionary transitions in individuality and life cycle closure"
+title: "[A50] Evolutionary transitions in individuality and life cycle closure"
 authors:  
  - Guilhem Doulcier
  - Peter Takacs
@@ -49,7 +49,7 @@ publication_types:
 - article-journal
 
 # Publication name and optional abbreviated publication name.
-publication: "_Philosophy of Science_, 91(5), pp. 1425-1434"
+publication: "_Philosophy of Science_, 91(5), pp. 1393-1403"
 publication_short: ""
 
 doi: "10.1017/psa.2023.162"
@@ -57,7 +57,7 @@ doi: "10.1017/psa.2023.162"
 abstract: "Fitness has taken center stage in debates concerning how best to identify evolutionary transitions in individuality (ETIs). An influential framework proposes that an ETI occurs only when fitness is exported from constituent particles to a collective. We reformulate the conceptual structure of this framework as involving three steps. The culminating step compares “counterfactual” fitnesses against a long-run measure of fitness. This comparison assumes that collective-level fitness mereologically supervenes on particle fitness. However, if this assumption is rigorously enforced, the proposed conditions for identifying ETIs prove to be too weak. We here suggest an alternative model of ETIs centered around traits."
 
 # Summary. An optional shortened abstract.
-summary: "_Philosophy of Science_, 91(5), pp. 1425-1434"
+summary: "_Philosophy of Science_, 91(5), pp. 1393-1403"
 
 #Feel free to add others
 tags:
