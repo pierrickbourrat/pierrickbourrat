@@ -6,7 +6,7 @@ title: "1. Surveillance Cues Enhance Moral Condemnation"
 pub_category: "Journal Articles"
 pub_number: 1
 authors:
-- admin
+- me
 - Nicolas Baumard 
 - Ryan McKay
 
@@ -15,8 +15,6 @@ authors:
 
 author_notes:
  - "Corresponding author"
- - 
- - 
  
 date: 2011-04-01T08:32:19+10:00
 

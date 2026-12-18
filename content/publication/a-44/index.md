@@ -6,7 +6,7 @@ title: "44. What is the price of using the Price equation in ecology?"
 pub_category: "Journal Articles"
 pub_number: 44
 authors:
- - admin
+ - me
  - William Godsoe
  - Pradeep Pillai
  - Tarik C. Gouhier

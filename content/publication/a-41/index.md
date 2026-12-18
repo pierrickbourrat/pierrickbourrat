@@ -6,7 +6,7 @@ title: "41. Tradeoff breaking as a model of evolutionary transitions in individu
 pub_category: "Journal Articles"
 pub_number: 41
 authors:
- - admin
+ - me
  - Guilhem Doulcier
  - Caroline J. Rose
  - Paul B. Rainey

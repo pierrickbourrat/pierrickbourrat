@@ -6,7 +6,7 @@ title: "52. Adding causality to the information-theoretic perspective on individ
 pub_category: "Journal Articles"
 pub_number: 52
 authors:  
- - admin
+ - me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.

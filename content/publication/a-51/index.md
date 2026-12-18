@@ -6,7 +6,7 @@ title: "51. Moving past conventionalism about multilevel selection"
 pub_category: "Journal Articles"
 pub_number: 51
 authors:  
- - admin
+ - me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.

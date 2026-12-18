@@ -5,14 +5,12 @@ pub_number: 59
 authors:
 - Joshua R. Christie
 - Carl Brusse
-- admin
+- me
 - Peter Takacs
 - Paul E. Griffiths
 
 author_notes:
- - 
  - "corresponding author"
- -
 
 date: '2022-10-01'
 publishDate: '2025-01-09T23:41:14.423578Z'

@@ -8,7 +8,7 @@ pub_number: 42
 authors:
  - Matthew C. Nitschke
  - Andrew J. Black
- - admin
+ - me
  - Paul B. Rainey
  
  

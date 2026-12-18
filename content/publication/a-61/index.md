@@ -5,7 +5,7 @@ pub_number: 61
 authors:
 - Daniel J. B. Smith
 - Guilhem Doulcier
-- admin
+- me
 - Peter Takacs
 - Joanna Masel
 date: '2026-07-06'

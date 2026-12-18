@@ -7,15 +7,12 @@ pub_category: "Journal Articles"
 pub_number: 4
 authors:
 - Hugo Viciana
-- admin
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2011-01-01T08:32:19+10:00
 

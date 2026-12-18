@@ -7,15 +7,12 @@ pub_category: "Journal Articles"
 pub_number: 37
 authors:
 - Peter Takacs
-- admin
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2022-03-28T08:32:19+10:00
 
@@ -59,7 +56,6 @@ summary: "(2022). _Biology & Philosophy_, 37(2), 12"
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

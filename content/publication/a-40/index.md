@@ -8,7 +8,7 @@ pub_number: 40
 authors:
  - Joshua Christie
  - Carl Brusse
- - admin
+ - me
  - Peter Takacs
  - Paul Griffiths
  

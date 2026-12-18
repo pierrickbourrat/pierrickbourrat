@@ -7,13 +7,12 @@ pub_category: "Journal Articles"
 pub_number: 17
 authors:
 - Qiaoying Lu
-- admin
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
  - "equal first author"
   
  
@@ -59,7 +58,6 @@ summary: "(2018). _The British Journal For The Philosophy of Science_, 69(3), pp
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

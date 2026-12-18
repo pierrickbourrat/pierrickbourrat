@@ -6,16 +6,12 @@ title: "26. Causation and Single Nucleotide Polymorphism Heritability"
 pub_category: "Journal Articles"
 pub_number: 26
 authors:
-- admin
-- 
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2020-12-01T08:32:19+10:00
 
@@ -59,7 +55,6 @@ summary: "(2020). _Philosophy of Science_, 87(5), pp. 1073–1083"
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

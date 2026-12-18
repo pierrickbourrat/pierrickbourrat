@@ -3,7 +3,7 @@ title: "58. Independence and the Levels of Selection"
 pub_category: "Journal Articles"
 pub_number: 58
 authors:
-- admin
+- me
 date: '2024-12-01'
 publishDate: '2025-01-09T23:41:14.416376Z'
 publication_types:

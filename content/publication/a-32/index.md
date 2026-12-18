@@ -6,7 +6,7 @@ title: "32. The Idea of Mismatch in Evolutionary Medicine"
 pub_category: "Journal Articles"
 pub_number: 32
 authors:
-- admin
+- me
 - Paul Griffiths
 
 

@@ -3,7 +3,7 @@ title: "63. Three kinds of equivalence for levels of selection: an information-b
 pub_category: "Journal Articles"
 pub_number: 63
 authors:
-- admin
+- me
 date: '2026-10-17'
 publication_types:
 - article-journal

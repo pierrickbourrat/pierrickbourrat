@@ -7,16 +7,13 @@ pub_category: "Encyclopedia Entries"
 pub_number: 1
 authors:
 - John Wilkins
-- admin
+- me
 
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2018-01-01T08:32:19+10:00
 
@@ -61,7 +58,6 @@ summary: "(2018). Replication and Reproduction. In E. N. Zalta (Ed.), _The Stanf
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

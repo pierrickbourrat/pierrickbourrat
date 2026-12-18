@@ -6,16 +6,12 @@ title: "3. Review of 'Inheritance Systems and the Extended Evolutionary Synthesi
 pub_category: "Book Reviews"
 pub_number: 3
 authors:
-- admin
-- 
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2021-11-13T08:32:19+10:00
 
@@ -60,7 +56,6 @@ summary: "(2021). _BSPS_"
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

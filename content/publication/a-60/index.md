@@ -3,8 +3,8 @@ title: "60. Reproducees, reproducers, and Darwinian individuals"
 pub_category: "Journal Articles"
 pub_number: 60
 authors:
-- admin
-date: '2025'
+- me
+date: '2025-01-01'
 publishDate: '2025-04-09T23:41:14.416376Z'
 publication_types:
 - article-journal

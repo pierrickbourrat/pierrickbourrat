@@ -6,16 +6,13 @@ title: "16. Multispecies individuals"
 pub_category: "Journal Articles"
 pub_number: 16
 authors:
-- admin
+- me
 - Paul E. Griffiths
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2018-05-14T08:32:19+10:00
 

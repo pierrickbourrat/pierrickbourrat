@@ -6,7 +6,7 @@ title: "45. A coarse-graining account of individuality: how the emergence of ind
 pub_category: "Journal Articles"
 pub_number: 45
 authors:
- - admin
+ - me
 
  
  

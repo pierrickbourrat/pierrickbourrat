@@ -6,7 +6,7 @@ title: "43. A Pricean formalization of Gaia"
 pub_category: "Journal Articles"
 pub_number: 43
 authors:
- - admin
+ - me
  
  
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.

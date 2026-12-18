@@ -6,16 +6,13 @@ title: "12. Dissolving the missing heritability problem"
 pub_category: "Journal Articles"
 pub_number: 12
 authors:
-- admin
+- me
 - Qiaoying Lu
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2017-02-01T08:32:19+10:00
 
@@ -59,7 +56,6 @@ summary: "(2017). _Philosophy of Science_, 84(5), pp. 1055–1067"
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

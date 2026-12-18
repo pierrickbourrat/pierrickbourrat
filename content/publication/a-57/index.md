@@ -3,7 +3,7 @@ title: "57. Individuality Through Ecology: Rethinking the Evolution of Complex L
 pub_category: "Journal Articles"
 pub_number: 57
 authors:
-- admin
+- me
 - Peter Takacs
 - Guilhem Doulcier
 - Matthew C. Nitschke

@@ -6,16 +6,12 @@ title: "8. Levels of selection are artefacts of different fitness temporal measu
 pub_category: "Journal Articles"
 pub_number: 8
 authors:
-- admin
-- 
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2015-03-01T08:32:19+10:00
 
@@ -59,7 +55,6 @@ summary: "(2015). _Ratio_, 28(1), pp. 40–50"
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

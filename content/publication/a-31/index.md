@@ -6,16 +6,12 @@ title: "31. Measuring Causal Invariance Formally"
 pub_category: "Journal Articles"
 pub_number: 31
 authors:
-- admin
-- 
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2021-05-30T08:32:19+10:00
 

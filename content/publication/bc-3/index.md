@@ -6,16 +6,12 @@ title: "3. Origins and evolution of religion from a Darwinian point of view: Syn
 pub_category: "Book Chapters"
 pub_number: 3
 authors:
-- admin
-- 
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2015-01-01T08:32:19+10:00
 
@@ -58,7 +54,6 @@ summary: "(2015). In T. Heams, P. Huneman, G. Lecointre, & M. Silberstein (Eds.)
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

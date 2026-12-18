@@ -6,16 +6,12 @@ title: "4. Sélection Naturelle"
 pub_category: "Encyclopedia Entries"
 pub_number: 4
 authors:
-- admin
-- 
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2016-01-01T08:32:19+10:00
 
@@ -60,7 +56,6 @@ summary: "(2016). In M. Kristanek (Ed.), _Encyclopédie Philosophique_"
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

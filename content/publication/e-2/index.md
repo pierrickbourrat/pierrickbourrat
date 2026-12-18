@@ -6,16 +6,12 @@ title: "2. Genetic Relatedness"
 pub_category: "Encyclopedia Entries"
 pub_number: 2
 authors:
-- admin
-- 
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2019-01-01T08:32:19+10:00
 
@@ -61,7 +57,6 @@ summary: "(2019). In T. K. Shackelford & V. A. Weekes-Shackelford (Eds.), _Encyc
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

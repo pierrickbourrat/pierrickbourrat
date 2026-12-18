@@ -6,15 +6,12 @@ title: "6. In what sense can there be conflict between the levels of selection?"
 pub_category: "Book Chapters"
 pub_number: 6
 authors:
-- admin
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2025-11-01T08:32:19+10:00
 
@@ -56,7 +53,6 @@ abstract: ""
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

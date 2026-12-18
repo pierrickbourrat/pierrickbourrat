@@ -7,17 +7,14 @@ pub_category: "Book Chapters"
 pub_number: 2
 authors:
 - Michael J. Duncan  
-- admin
+- me
 - Jennifer DeBerardinis
 - Maureen A. O’Malley
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
  - "equal first author"
- - 
- -
  
 date: 2013-01-01T08:32:19+10:00
 
@@ -60,7 +57,6 @@ summary: "(2013). In K. Kampourakis (Ed.), _The Philosophy of Biology_, (pp. 373
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

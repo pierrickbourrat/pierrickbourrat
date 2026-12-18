@@ -6,7 +6,7 @@ title: "1. When local causes are more explanatorily useful"
 pub_category: "Commentaries"
 pub_number: 1
 authors:
- - admin
+ - me
  
  
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.

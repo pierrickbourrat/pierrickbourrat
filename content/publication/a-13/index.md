@@ -6,7 +6,7 @@ title: "13. Why the missing heritability might not be in the DNA"
 pub_category: "Journal Articles"
 pub_number: 13
 authors:
-- admin
+- me
 - Qiaoying Lu
 - Eva Jablonka
 
@@ -15,8 +15,6 @@ authors:
 
 author_notes:
  - "corresponding author"
- - 
- - 
  
 date: 2017-07-01T08:32:19+10:00
 
@@ -60,7 +58,6 @@ summary: "(2017). _BioEssays_, 39(7)"
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

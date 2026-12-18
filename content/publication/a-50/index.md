@@ -8,7 +8,7 @@ pub_number: 50
 authors:  
  - Guilhem Doulcier
  - Peter Takacs
- - admin
+ - me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.

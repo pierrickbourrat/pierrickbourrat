@@ -4,7 +4,7 @@ pub_category: "Journal Articles"
 pub_number: 64
 authors:
 - Riin Kõiv
-- admin
+- me
 date: '2026-12-18'
 publication_types:
 - article-journal

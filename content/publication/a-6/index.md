@@ -6,16 +6,12 @@ title: "6. How to Read ‘Heritability’ in the Recipe Approach to Natural Sele
 pub_category: "Journal Articles"
 pub_number: 6
 authors:
-- admin
-- 
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2015-08-28T08:32:19+10:00
 
@@ -59,7 +55,6 @@ summary: "(2015). _The British Journal for the Philosophy of Science_, 66(4), pp
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

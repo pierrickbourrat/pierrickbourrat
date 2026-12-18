@@ -6,7 +6,7 @@ title: "46. Multilevel selection 1, multilevel selection 2, and the Price equati
 pub_category: "Journal Articles"
 pub_number: 46
 authors:
- - admin
+ - me
 
  
  

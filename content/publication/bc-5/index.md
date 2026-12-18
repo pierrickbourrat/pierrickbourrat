@@ -8,14 +8,12 @@ pub_number: 5
 authors:
 - Guilhem Doulcier
 - Katrin Hammerschmidt
-- admin
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
  - "corresponding author"
  
 date: 2022-06-08T08:32:19+10:00
@@ -59,7 +57,6 @@ summary: "(2022). In M. Herron, W. C. Ratcliff, & P. L. Conlin (Eds.), _The Evol
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

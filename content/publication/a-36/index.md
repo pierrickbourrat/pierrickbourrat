@@ -6,16 +6,12 @@ title: "36. Evolutionary Transitions in Individuality by Endogenization of Scaff
 pub_category: "Journal Articles"
 pub_number: 36
 authors:
-- admin
-- 
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2025-12-09T08:32:19+10:00
 
@@ -58,7 +54,6 @@ abstract: "The hierarchy of life is the result of a succession of evolutionary t
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

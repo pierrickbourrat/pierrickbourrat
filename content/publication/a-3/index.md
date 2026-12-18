@@ -7,15 +7,13 @@ pub_category: "Journal Articles"
 pub_number: 3
 authors:
 - Quentin D. Atkinson
-- admin
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
  - "equal first author"
- - 
  
 date: 2011-01-01T08:32:19+10:00
 

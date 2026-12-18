@@ -6,16 +6,12 @@ title: "10. Generalizing Contextual Analysis"
 pub_category: "Journal Articles"
 pub_number: 10
 authors:
-- admin
-- 
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2016-05-26T08:32:19+10:00
 

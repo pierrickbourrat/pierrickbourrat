@@ -6,7 +6,7 @@ title: "2. Supernatural Punishment and Individual Social Compliance across Cultu
 pub_category: "Journal Articles"
 pub_number: 2
 authors:
-- admin
+- me
 - Quentin D. Atkinson
 - Robin I.M. Dunbar
 
@@ -15,8 +15,6 @@ authors:
 
 author_notes:
  - "Corresponding author"
- - 
- - 
  
 date: 2011-08-17T08:32:19+10:00
 

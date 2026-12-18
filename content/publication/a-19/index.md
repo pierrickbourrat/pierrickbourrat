@@ -6,16 +6,12 @@ title: "19. On Calcott’s permissive and instructive cause distinction"
 pub_category: "Journal Articles"
 pub_number: 19
 authors:
-- admin
-- 
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2019-11-24T08:32:19+10:00
 

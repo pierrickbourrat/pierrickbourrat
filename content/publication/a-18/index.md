@@ -6,16 +6,12 @@ title: "18. Have Causal Claims About the Gut Microbiome Been Over-Hyped?"
 pub_category: "Journal Articles"
 pub_number: 18
 authors:
-- admin
-- 
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2018-12-01T08:32:19+10:00
 
@@ -59,7 +55,6 @@ summary: "(2018). _BioEssays_, 40(12), 1800178"
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

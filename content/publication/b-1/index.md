@@ -6,16 +6,12 @@ title: "1. Facts, Conventions, and the Levels of Selection"
 pub_category: "Book"
 pub_number: 1
 authors:
-- admin
-- 
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2021-09-30T08:32:19+10:00
 
@@ -58,7 +54,6 @@ summary: "(2021). _Cambridge University Press_"
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

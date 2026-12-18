@@ -6,16 +6,12 @@ title: "23. In what sense can there be evolution by natural selection without pe
 pub_category: "Journal Articles"
 pub_number: 23
 authors:
-- admin
-- 
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2019-06-17T08:32:19+10:00
 
@@ -59,7 +55,6 @@ summary: "(2019). _International Studies in the Philosophy of Science_, 32(1), p
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

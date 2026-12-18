@@ -6,16 +6,12 @@ title: "1. Review of 'Evolution by Natural Selection: Confidence, Evidence and t
 pub_category: "Book Reviews"
 pub_number: 1
 authors:
-- admin
-- 
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2017-01-01T08:32:19+10:00
 
@@ -61,7 +57,6 @@ summary: "(2017). _Australasian Journal of Philosophy_, 95(4), 816–819"
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

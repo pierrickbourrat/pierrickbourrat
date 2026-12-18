@@ -6,16 +6,12 @@ title: "5. Review of 'Philosophy, History and Biology: Essays in Honour of Jean 
 pub_category: "Book Reviews"
 pub_number: 5
 authors:
-- admin
-- 
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2024-12-13T08:32:19+10:00
 
@@ -60,7 +56,6 @@ abstract: ""
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

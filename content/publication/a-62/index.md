@@ -3,7 +3,7 @@ title: "62. Agency, goal directedness, and the levels of biological organization
 pub_category: "Journal Articles"
 pub_number: 62
 authors:
-- admin
+- me
 - Andrew B. Barron
 date: '2026-08-01'
 publication_types:

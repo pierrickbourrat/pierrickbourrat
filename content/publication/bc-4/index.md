@@ -6,7 +6,7 @@ title: "4. Supernatural Beliefs and the Evolution of Cooperation"
 pub_category: "Book Chapters"
 pub_number: 4
 authors:
-- admin
+- me
 - Viciana, Hugo
 
 
@@ -14,8 +14,6 @@ authors:
 
 author_notes:
  - "corresponding author"
- - 
- - 
  
 date: 2021-01-01T08:32:19+10:00
 
@@ -58,7 +56,6 @@ summary: "(2021). In J. R. Liddle & T. K. Shackelford (Eds.), _The Oxford Handbo
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

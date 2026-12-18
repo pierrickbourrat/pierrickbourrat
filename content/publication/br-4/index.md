@@ -6,16 +6,12 @@ title: "4. Review of 'Biological Individuality. Cambridge Elements in the Philos
 pub_category: "Book Reviews"
 pub_number: 4
 authors:
-- admin
-- 
+- me
 
 
 # Options for author note such as "contributed equally" in the example below, assuming they are three authors, the third author is corresponding author.
 
 author_notes:
- - 
- - 
- - 
  
 date: 2024-12-30T23:28:48+10:00
 
@@ -60,7 +56,6 @@ abstract: ""
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 

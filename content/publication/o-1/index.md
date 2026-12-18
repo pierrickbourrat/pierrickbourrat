@@ -5,7 +5,7 @@ pub_category: "Other"
 pub_number: 1
 authors:
 - Pierrick Bourrat
-date: '2011'
+date: '2011-01-01'
 publishDate: '2013-12-12T08:25:03.908615Z'
 publication_types: [comment]
 
@@ -21,7 +21,6 @@ summary: "(2013). _International Cognition and Culture Institute_"
 
 #Feel free to add others
 tags:
-- 
 
 categories: []
 
