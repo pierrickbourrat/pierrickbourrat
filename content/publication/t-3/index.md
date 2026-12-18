@@ -1,5 +1,5 @@
 ---
-title: "1. Reconceptualising Evolution by Natural Selection"
+title: "Reconceptualising Evolution by Natural Selection"
 pub_category: "Thesis"
 pub_number: 1
 authors:

@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "15. Natural selection and drift as individual-level causes of evolution"
+title: "Natural selection and drift as individual-level causes of evolution"
 pub_category: "Journal Articles"
 pub_number: 15
 authors:

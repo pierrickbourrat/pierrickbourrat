@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "35. Unifying heritability in evolutionary theory"
+title: "Unifying heritability in evolutionary theory"
 pub_category: "Journal Articles"
 pub_number: 35
 authors:

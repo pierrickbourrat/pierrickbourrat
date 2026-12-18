@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/ 
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "46. Multilevel selection 1, multilevel selection 2, and the Price equation: a reappraisal"
+title: "Multilevel selection 1, multilevel selection 2, and the Price equation: a reappraisal"
 pub_category: "Journal Articles"
 pub_number: 46
 authors:

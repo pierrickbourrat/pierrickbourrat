@@ -1,5 +1,5 @@
 ---
-title: "56. 'Evolvability: Filling the Explanatory Gap between Adaptedness and the Long-Term Mathematical Conception of Fitness'"
+title: "'Evolvability: Filling the Explanatory Gap between Adaptedness and the Long-Term Mathematical Conception of Fitness'"
 pub_category: "Journal Articles"
 pub_number: 56
 authors:

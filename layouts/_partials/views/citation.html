@@ -1,6 +1,6 @@
 {{ $item := .item }}
-{{ $num := "" }}{{ with findRE `^[0-9]+\.` $item.Title }}{{ $num = index . 0 }}{{ end }}
-{{ $title := replaceRE `^[0-9]+\.\s*` "" $item.Title }}
+{{ $num := "" }}{{ with $item.Params.pub_number }}{{ $num = printf "%v." . }}{{ end }}
+{{ $title := $item.Title }}
 {{ $year_value := $item.Params.event_start | default $item.Date }}
 {{ $year := $item.Params.display_year | default ((time $year_value).Format "2006") }}
 {{ $has_attachments := partial "functions/has_attachments" $item }}

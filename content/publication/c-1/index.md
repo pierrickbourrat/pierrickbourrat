@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/ 
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "1. When local causes are more explanatorily useful"
+title: "When local causes are more explanatorily useful"
 pub_category: "Commentaries"
 pub_number: 1
 authors:

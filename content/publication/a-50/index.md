@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/ 
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "50. Evolutionary transitions in individuality and life cycle closure"
+title: "Evolutionary transitions in individuality and life cycle closure"
 pub_category: "Journal Articles"
 pub_number: 50
 authors:  

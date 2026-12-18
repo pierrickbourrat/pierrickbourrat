@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "12. Dissolving the missing heritability problem"
+title: "Dissolving the missing heritability problem"
 pub_category: "Journal Articles"
 pub_number: 12
 authors:

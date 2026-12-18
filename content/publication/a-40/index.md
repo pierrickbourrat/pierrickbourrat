@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/ 
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "40. Target Article: Are biological traits explained by their ‘selected effect’ functions?"
+title: "Target Article: Are biological traits explained by their ‘selected effect’ functions?"
 pub_category: "Journal Articles"
 pub_number: 40
 authors:

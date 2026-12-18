@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "21. Evolutionary transitions in heritability and individuality"
+title: "Evolutionary transitions in heritability and individuality"
 pub_category: "Journal Articles"
 pub_number: 21
 authors:

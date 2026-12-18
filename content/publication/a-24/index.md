@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "24. Transitions in Individuality: A formal analysis"
+title: "Transitions in Individuality: A formal analysis"
 pub_category: "Journal Articles"
 pub_number: 24
 authors:

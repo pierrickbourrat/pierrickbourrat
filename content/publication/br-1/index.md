@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "1. Review of 'Evolution by Natural Selection: Confidence, Evidence and the Gap<,' by Michaelis Michael"
+title: "Review of 'Evolution by Natural Selection: Confidence, Evidence and the Gap<,' by Michaelis Michael"
 pub_category: "Book Reviews"
 pub_number: 1
 authors:

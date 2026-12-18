@@ -1,5 +1,5 @@
 ---
-title: "55. Stability of Ecologically Scaffolded Traits during Evolutionary Transitions in Individuality"
+title: "Stability of Ecologically Scaffolded Traits during Evolutionary Transitions in Individuality"
 pub_category: "Journal Articles"
 pub_number: 55
 authors:

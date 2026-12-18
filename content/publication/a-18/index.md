@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "18. Have Causal Claims About the Gut Microbiome Been Over-Hyped?"
+title: "Have Causal Claims About the Gut Microbiome Been Over-Hyped?"
 pub_category: "Journal Articles"
 pub_number: 18
 authors:

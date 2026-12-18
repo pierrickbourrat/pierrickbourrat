@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/ 
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "52. Adding causality to the information-theoretic perspective on individuality"
+title: "Adding causality to the information-theoretic perspective on individuality"
 pub_category: "Journal Articles"
 pub_number: 52
 authors:  

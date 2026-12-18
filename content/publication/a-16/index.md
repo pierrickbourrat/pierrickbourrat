@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "16. Multispecies individuals"
+title: "Multispecies individuals"
 pub_category: "Journal Articles"
 pub_number: 16
 authors:

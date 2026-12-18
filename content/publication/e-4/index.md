@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "4. Sélection Naturelle"
+title: "Sélection Naturelle"
 pub_category: "Encyclopedia Entries"
 pub_number: 4
 authors:

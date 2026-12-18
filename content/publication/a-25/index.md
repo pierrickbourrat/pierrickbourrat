@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "25. Evolution is about Populations, but its Causes are about Individuals"
+title: "Evolution is about Populations, but its Causes are about Individuals"
 pub_category: "Journal Articles"
 pub_number: 25
 authors:

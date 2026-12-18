@@ -1,5 +1,5 @@
 ---
-title: "58. Independence and the Levels of Selection"
+title: "Independence and the Levels of Selection"
 pub_category: "Journal Articles"
 pub_number: 58
 authors:

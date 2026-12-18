@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "17. The Evolutionary Gene and the Extended Evolutionary Synthesis"
+title: "The Evolutionary Gene and the Extended Evolutionary Synthesis"
 pub_category: "Journal Articles"
 pub_number: 17
 authors:

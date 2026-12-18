@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "37. The arithmetic mean of what? A Cautionary Tale about the Use of the Geometric Mean as a Measure of Fitness"
+title: "The arithmetic mean of what? A Cautionary Tale about the Use of the Geometric Mean as a Measure of Fitness"
 pub_category: "Journal Articles"
 pub_number: 37
 authors:

@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "14. Interpreting Heritability Causally"
+title: "Interpreting Heritability Causally"
 pub_category: "Journal Articles"
 pub_number: 14
 authors:

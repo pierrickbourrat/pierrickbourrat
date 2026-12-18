@@ -1,5 +1,5 @@
 ---
-title: "59. Let's Get to Work: A Response to Our Commentators"
+title: "Let's Get to Work: A Response to Our Commentators"
 pub_category: "Journal Articles"
 pub_number: 59
 authors:

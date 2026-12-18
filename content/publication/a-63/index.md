@@ -1,5 +1,5 @@
 ---
-title: "63. Three kinds of equivalence for levels of selection: an information-based approach"
+title: "Three kinds of equivalence for levels of selection: an information-based approach"
 pub_category: "Journal Articles"
 pub_number: 63
 authors:
