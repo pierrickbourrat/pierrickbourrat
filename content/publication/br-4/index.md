@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "4. Review of 'Biological Individuality. Cambridge Elements in the Philosophy of Biology,' by Alison K. McConwell"
+pub_category: "Book Reviews"
+pub_number: 4
 authors:
 - admin
 - 

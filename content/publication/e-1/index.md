@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "1. Replication and Reproduction"
+pub_category: "Encyclopedia Entries"
+pub_number: 1
 authors:
 - John Wilkins
 - admin

@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "5. Review of 'Philosophy, History and Biology: Essays in Honour of Jean Gayon,' edited by  P.-O. Méthot."
+pub_category: "Book Reviews"
+pub_number: 5
 authors:
 - admin
 - 

@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "1. L’évolution de la religion d’un point de vue darwinien: Synthèse des différentes théories"
+pub_category: "Book Chapters"
+pub_number: 1
 authors:
 - admin
 - 

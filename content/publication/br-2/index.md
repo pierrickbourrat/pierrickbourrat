@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "2. Review of 'Biological Individuality: Integrating Scientific, Philosophical, and Historical Perspectives,' by Scott Lidgard and Lynn Nyhart"
+pub_category: "Book Reviews"
+pub_number: 2
 authors:
 - admin
 - 

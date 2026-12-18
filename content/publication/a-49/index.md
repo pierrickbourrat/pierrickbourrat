@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "49. From fitness-centered to trait-centered explanations: what evolutionary transitions in individuality teach us about fitness"
+pub_category: "Journal Articles"
+pub_number: 49
 authors:  
  - Peter Takacs
  - Guilhem Doulcier

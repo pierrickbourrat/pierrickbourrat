@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "28. Ecological scaffolding and the evolution of individuality"
+pub_category: "Journal Articles"
+pub_number: 28
 authors:
 - Andrew J. Black
 - admin

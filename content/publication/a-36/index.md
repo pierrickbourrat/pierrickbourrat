@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "36. Evolutionary Transitions in Individuality by Endogenization of Scaffolded Properties"
+pub_category: "Journal Articles"
+pub_number: 36
 authors:
 - admin
 - 

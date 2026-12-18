@@ -1,5 +1,7 @@
 ---
 title: "64. Is evidence regarding population level genetic causation also evidence regarding individual-level genetic causation?"
+pub_category: "Journal Articles"
+pub_number: 64
 authors:
 - Riin Kõiv
 - admin

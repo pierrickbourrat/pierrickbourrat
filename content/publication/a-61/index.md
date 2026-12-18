@@ -1,5 +1,7 @@
 ---
 title: "61. Why there are so many definitions of fitness in models"
+pub_category: "Journal Articles"
+pub_number: 61
 authors:
 - Daniel J. B. Smith
 - Guilhem Doulcier

@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "3. Beliefs about God, the Afterlife and Morality Support the Role of Supernatural Policing in Human Cooperation"
+pub_category: "Journal Articles"
+pub_number: 3
 authors:
 - Quentin D. Atkinson
 - admin

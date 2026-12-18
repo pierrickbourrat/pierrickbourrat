@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "41. Tradeoff breaking as a model of evolutionary transitions in individuality and limits of the fitness-decoupling metaphor"
+pub_category: "Journal Articles"
+pub_number: 41
 authors:
  - admin
  - Guilhem Doulcier

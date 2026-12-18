@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "23. In what sense can there be evolution by natural selection without perfect inheritance?"
+pub_category: "Journal Articles"
+pub_number: 23
 authors:
 - admin
 - 

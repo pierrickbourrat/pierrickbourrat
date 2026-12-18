@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "38. Grains of description in biological and cultural transmission"
+pub_category: "Journal Articles"
+pub_number: 38
 authors:
 - admin
 - Mathieu Charbonneau

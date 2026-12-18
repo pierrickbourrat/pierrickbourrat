@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "48. A New Set of Criteria for Units of Selection"
+pub_category: "Journal Articles"
+pub_number: 48
 authors:  
  - admin
 

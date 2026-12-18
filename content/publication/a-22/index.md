@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "22. Natural selection and the reference grain problem"
+pub_category: "Journal Articles"
+pub_number: 22
 authors:
 - admin
 - 

@@ -1,5 +1,7 @@
 ---
 title: "57. Individuality Through Ecology: Rethinking the Evolution of Complex Life From an Externalist Perspective'"
+pub_category: "Journal Articles"
+pub_number: 57
 authors:
 - admin
 - Peter Takacs

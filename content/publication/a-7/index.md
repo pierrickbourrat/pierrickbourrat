@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "7. Distinguishing natural selection from other evolutionary processes in the evolution of altruism"
+pub_category: "Journal Articles"
+pub_number: 7
 authors:
 - admin
 - 

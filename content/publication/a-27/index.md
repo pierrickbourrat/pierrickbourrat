@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "27. Heritability, causal influence and locality"
+pub_category: "Journal Articles"
+pub_number: 27
 authors:
 - admin
 - 

@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "13. Why the missing heritability might not be in the DNA"
+pub_category: "Journal Articles"
+pub_number: 13
 authors:
 - admin
 - Qiaoying Lu

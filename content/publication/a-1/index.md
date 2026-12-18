@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "1. Surveillance Cues Enhance Moral Condemnation"
+pub_category: "Journal Articles"
+pub_number: 1
 authors:
 - admin
 - Nicolas Baumard 

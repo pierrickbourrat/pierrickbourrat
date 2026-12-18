@@ -1,5 +1,7 @@
 ---
 title: "54. Are Biology Experts and Novices Function Pluralists?"
+pub_category: "Journal Articles"
+pub_number: 54
 authors:
 - Andrew J. Roberts
 - admin

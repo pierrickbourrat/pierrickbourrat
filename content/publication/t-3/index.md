@@ -1,5 +1,7 @@
 ---
-title: "3. Reconceptualising Evolution by Natural Selection"
+title: "1. Reconceptualising Evolution by Natural Selection"
+pub_category: "Thesis"
+pub_number: 1
 authors:
 - Pierrick Bourrat
 date: '2014-01-01'

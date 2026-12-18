@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "1. Facts, Conventions, and the Levels of Selection"
+pub_category: "Book"
+pub_number: 1
 authors:
 - admin
 - 

@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "34. Fitness: Static or dynamic?"
+pub_category: "Journal Articles"
+pub_number: 34
 authors:
 - Peter Takacs
 - admin

@@ -13,20 +13,13 @@ sections:
       spacing:
         padding: ["20px", "0", "0", "0"]  # Reduce bottom padding
       css_class: "pub-title"  # Custom class for styling
-  - block: collection
+  - block: publications-categorized
     content:
-      title: ""  # Empty to avoid duplicate title (page title is enough)
-      text: ""   # Optional intro text if desired
-      filters:
-        folders:
-          - publication  # Source folder for publication content
-      count: 0   # Show all items (no pagination limit)
+      title: ""
     design:
-      view: citation  # Compact view for a clean list
-      columns: "1"   # Single column layout
-      sort_by: "Date"  # Sort by publication date
-      sort_ascending: false  # Reverse order (newest first)
-      disable_individual_pages: true  # Prevents individual pages
+      columns: "1"
+      spacing:
+        padding: ["0", "0", "40px", "0"]
 
 # Optional banner
 banner:

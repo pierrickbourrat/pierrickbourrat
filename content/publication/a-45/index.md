@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "45. A coarse-graining account of individuality: how the emergence of individuals represents a summary of lower-level evolutionary processes?"
+pub_category: "Journal Articles"
+pub_number: 45
 authors:
  - admin
 

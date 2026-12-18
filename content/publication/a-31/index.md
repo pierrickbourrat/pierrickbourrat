@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "31. Measuring Causal Invariance Formally"
+pub_category: "Journal Articles"
+pub_number: 31
 authors:
 - admin
 - 

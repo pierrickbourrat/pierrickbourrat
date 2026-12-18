@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "5. Division of labor and fitness decoupling in evolutionary transitions in individuality"
+pub_category: "Book Chapters"
+pub_number: 5
 authors:
 - Guilhem Doulcier
 - Katrin Hammerschmidt

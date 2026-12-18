@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "47. Integrating evolutionary, developmental and physiological mismatch"
+pub_category: "Journal Articles"
+pub_number: 47
 authors:  
  - Paul Griffiths
  - admin

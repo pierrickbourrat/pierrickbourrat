@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "29. Taming Fitness: Organism-Environment Interdependencies Preclude Long-Term Fitness Forecasting"
+pub_category: "Journal Articles"
+pub_number: 29
 authors:
 - Guilhem Doulcier
 - Peter Takacs

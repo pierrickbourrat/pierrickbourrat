@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "14. Interpreting Heritability Causally"
+pub_category: "Journal Articles"
+pub_number: 14
 authors:
 - Kate E. Lynch
 - admin

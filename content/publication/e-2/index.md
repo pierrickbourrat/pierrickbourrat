@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "2. Genetic Relatedness"
+pub_category: "Encyclopedia Entries"
+pub_number: 2
 authors:
 - admin
 - 

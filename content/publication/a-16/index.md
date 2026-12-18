@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "16. Multispecies individuals"
+pub_category: "Journal Articles"
+pub_number: 16
 authors:
 - admin
 - Paul E. Griffiths

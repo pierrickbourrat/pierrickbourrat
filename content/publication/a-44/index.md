@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "44. What is the price of using the Price equation in ecology?"
+pub_category: "Journal Articles"
+pub_number: 44
 authors:
  - admin
  - William Godsoe

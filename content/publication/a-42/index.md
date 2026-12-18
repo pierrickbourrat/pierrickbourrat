@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "42. The effect of bottleneck size on evolution in nested Darwinian populations"
+pub_category: "Journal Articles"
+pub_number: 42
 authors:
  - Matthew C. Nitschke
  - Andrew J. Black

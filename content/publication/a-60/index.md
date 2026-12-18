@@ -1,5 +1,7 @@
 ---
 title: "60. Reproducees, reproducers, and Darwinian individuals"
+pub_category: "Journal Articles"
+pub_number: 60
 authors:
 - admin
 date: '2025'

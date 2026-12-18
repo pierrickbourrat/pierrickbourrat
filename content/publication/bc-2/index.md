@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "2. Small things, big consequences: Microbiological perspectives on biology"
+pub_category: "Book Chapters"
+pub_number: 2
 authors:
 - Michael J. Duncan  
 - admin

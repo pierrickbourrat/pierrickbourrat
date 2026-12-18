@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "53. Context matters: a response to Autzen and Okasha’s reply to Takacs and Bourrat"
+pub_category: "Journal Articles"
+pub_number: 53
 authors:  
  - Peter Takacs
  - admin

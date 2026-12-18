@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "1. When local causes are more explanatorily useful"
+pub_category: "Commentaries"
+pub_number: 1
 authors:
  - admin
  

@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "3. Adaptations: Product of Evolution"
+pub_category: "Encyclopedia Entries"
+pub_number: 3
 authors:
 - admin
 - 

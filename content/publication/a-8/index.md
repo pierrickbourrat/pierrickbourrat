@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "8. Levels of selection are artefacts of different fitness temporal measures"
+pub_category: "Journal Articles"
+pub_number: 8
 authors:
 - admin
 - 

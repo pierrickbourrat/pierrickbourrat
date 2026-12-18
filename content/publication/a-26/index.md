@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "26. Causation and Single Nucleotide Polymorphism Heritability"
+pub_category: "Journal Articles"
+pub_number: 26
 authors:
 - admin
 - 

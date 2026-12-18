@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "25. Evolution is about Populations, but its Causes are about Individuals"
+pub_category: "Journal Articles"
+pub_number: 25
 authors:
 - admin
 - 

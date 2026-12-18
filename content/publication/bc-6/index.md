@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "6. In what sense can there be conflict between the levels of selection?"
+pub_category: "Book Chapters"
+pub_number: 6
 authors:
 - admin
 

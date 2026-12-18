@@ -3,6 +3,8 @@
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
 title: "30. Fidelity and the grain problem in cultural evolution"
+pub_category: "Journal Articles"
+pub_number: 30
 authors:
 - Mathieu Charbonneau
 - admin
