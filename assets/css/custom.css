@@ -36,3 +36,6 @@ div.mb-12:has(> div.prose .bio-text) > div.flex.items-center {
   #section-content-collection .p-8 { padding: 1.25rem !important; }
   #section-resume-biography-3 .grid { grid-template-columns: 1fr !important; }
 }
+/* Homepage: reduce gap between navbar and picture/text */
+.resume-biography { padding-top: 1.5rem !important; }
+@media (min-width: 768px) { .resume-biography { padding-top: 2rem !important; } }
