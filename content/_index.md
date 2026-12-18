@@ -1,20 +1,13 @@
 ---
-# Leave the homepage title empty to use the site title
 title: ""
 date: 2022-10-24
 type: landing
 
-design:
-  # Default section spacing
-  spacing: "6rem"
-
 sections:
-  - block: resume-biography-3
+  - block: resume-biography
     content:
-      # Choose a user profile to display (a folder name within `content/authors/`)
       username: admin
       text: ""
-      # Show a call-to-action button under your biography? (optional)
       button:
         text: Download CV
         url: uploads/resume.pdf
@@ -23,11 +16,34 @@ sections:
       background:
         color: black
         image:
-          # Add your image background to `assets/media/`.
           filename: stacked-peaks.svg
           filters:
             brightness: 1.0
           size: cover
           position: center
           parallax: false
+  - block: stats
+    content:
+      items:
+        - statistic: "83"
+          description: |
+            Publications
+        - statistic: "64"
+          description: |
+            Journal articles
+        - statistic: "1"
+          description: |
+            Book
+    design:
+      css_class: "bg-gray-100 dark:bg-gray-900"
+      spacing:
+        padding: [0, 0, 0, 0]
+  - block: markdown
+    content:
+      title: 'Research'
+      subtitle: ''
+      text: |-
+        I work on evolutionary theory: natural selection, levels of selection, individuality, and causation, and on the interplay between biological and cultural evolution.
+    design:
+      columns: '1'
 ---

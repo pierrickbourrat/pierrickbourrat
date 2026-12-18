@@ -8,6 +8,7 @@ i_am_a_sponsor: true
 appearance:
   mode: system
   color: emerald
+  font: serif
 
 # SEO
 marketing:
