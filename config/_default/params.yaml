@@ -26,6 +26,19 @@ hugoblox:
     # Social accounts (used for meta tags like Twitter Cards)
     social:
       twitter: "pierrickbourrat" # Twitter/X handle for Twitter Cards (without @)
+      links:
+        - icon: at-symbol
+          url: mailto:p.bourrat@gmail.com
+        - icon: academicons/google-scholar
+          url: https://scholar.google.com/citations?user=OdPTjCsAAAAJ&hl=en
+        - icon: academicons/philpapers
+          url: https://philpeople.org/profiles/pierrick-bourrat-1
+        - icon: academicons/researchgate
+          url: https://www.researchgate.net/profile/Pierrick-Bourrat
+        - icon: academicons/orcid
+          url: https://orcid.org/0000-0002-4465-6015
+        - icon: brands/x
+          url: https://x.com/pierrickbourrat
 
   # ────────────────────────────────────────────────────────────────────────────
   # THEME
@@ -115,7 +128,7 @@ hugoblox:
   # ────────────────────────────────────────────────────────────────────────────
   copyright:
     # Copyright notice - supports {year}, {name}, {license} placeholders
-    notice: "© {year} {name}. This work is licensed under {license}"
+    notice: "© {year} Pierrick Bourrat."
     license:
       type: cc # cc | custom
       allow_derivatives: false
