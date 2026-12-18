@@ -1,5 +1,5 @@
 ---
-title: "[A63] Three kinds of equivalence for levels of selection: an information-based approach"
+title: "63. Three kinds of equivalence for levels of selection: an information-based approach"
 authors:
 - admin
 date: '2026-10-17'

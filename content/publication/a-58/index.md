@@ -1,5 +1,5 @@
 ---
-title: "[A58] Independence and the Levels of Selection"
+title: "58. Independence and the Levels of Selection"
 authors:
 - admin
 date: '2024-12-01'

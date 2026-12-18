@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/ 
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[A49] From fitness-centered to trait-centered explanations: what evolutionary transitions in individuality teach us about fitness"
+title: "49. From fitness-centered to trait-centered explanations: what evolutionary transitions in individuality teach us about fitness"
 authors:  
  - Peter Takacs
  - Guilhem Doulcier

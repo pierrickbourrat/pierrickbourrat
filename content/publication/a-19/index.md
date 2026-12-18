@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[A19] On Calcott’s permissive and instructive cause distinction"
+title: "19. On Calcott’s permissive and instructive cause distinction"
 authors:
 - admin
 - 

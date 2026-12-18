@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[BC6] In what sense can there be conflict between the levels of selection?"
+title: "6. In what sense can there be conflict between the levels of selection?"
 authors:
 - admin
 

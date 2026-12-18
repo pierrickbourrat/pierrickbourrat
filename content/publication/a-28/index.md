@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[A28] Ecological scaffolding and the evolution of individuality"
+title: "28. Ecological scaffolding and the evolution of individuality"
 authors:
 - Andrew J. Black
 - admin

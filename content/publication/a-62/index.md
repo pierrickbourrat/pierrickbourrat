@@ -1,5 +1,5 @@
 ---
-title: "[A62] Agency, goal directedness, and the levels of biological organization"
+title: "62. Agency, goal directedness, and the levels of biological organization"
 authors:
 - admin
 - Andrew B. Barron

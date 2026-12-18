@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[A29] Taming Fitness: Organism-Environment Interdependencies Preclude Long-Term Fitness Forecasting"
+title: "29. Taming Fitness: Organism-Environment Interdependencies Preclude Long-Term Fitness Forecasting"
 authors:
 - Guilhem Doulcier
 - Peter Takacs

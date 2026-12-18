@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[BR2] Review of 'Biological Individuality: Integrating Scientific, Philosophical, and Historical Perspectives,' by Scott Lidgard and Lynn Nyhart"
+title: "2. Review of 'Biological Individuality: Integrating Scientific, Philosophical, and Historical Perspectives,' by Scott Lidgard and Lynn Nyhart"
 authors:
 - admin
 - 

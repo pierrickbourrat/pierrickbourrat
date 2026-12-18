@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[A32] The Idea of Mismatch in Evolutionary Medicine"
+title: "32. The Idea of Mismatch in Evolutionary Medicine"
 authors:
 - admin
 - Paul Griffiths

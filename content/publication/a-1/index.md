@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[A1] Surveillance Cues Enhance Moral Condemnation"
+title: "1. Surveillance Cues Enhance Moral Condemnation"
 authors:
 - admin
 - Nicolas Baumard 

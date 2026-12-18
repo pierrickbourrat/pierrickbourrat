@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[A34] Fitness: Static or dynamic?"
+title: "34. Fitness: Static or dynamic?"
 authors:
 - Peter Takacs
 - admin

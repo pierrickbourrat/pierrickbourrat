@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[A9] Levels, time and fitness in evolutionary transitions in individuality"
+title: "9. Levels, time and fitness in evolutionary transitions in individuality"
 authors:
 - admin
 - 

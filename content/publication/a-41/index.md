@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/ 
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[A41] Tradeoff breaking as a model of evolutionary transitions in individuality and limits of the fitness-decoupling metaphor"
+title: "41. Tradeoff breaking as a model of evolutionary transitions in individuality and limits of the fitness-decoupling metaphor"
 authors:
  - admin
  - Guilhem Doulcier

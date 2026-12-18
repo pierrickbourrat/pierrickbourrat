@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/ 
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[A42] The effect of bottleneck size on evolution in nested Darwinian populations"
+title: "42. The effect of bottleneck size on evolution in nested Darwinian populations"
 authors:
  - Matthew C. Nitschke
  - Andrew J. Black

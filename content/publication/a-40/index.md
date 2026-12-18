@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/ 
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[A40] Target Article: Are biological traits explained by their ‘selected effect’ functions?"
+title: "40. Target Article: Are biological traits explained by their ‘selected effect’ functions?"
 authors:
  - Joshua Christie
  - Carl Brusse

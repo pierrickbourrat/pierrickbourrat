@@ -1,5 +1,5 @@
 ---
-title: "[A61] Why there are so many definitions of fitness in models"
+title: "61. Why there are so many definitions of fitness in models"
 authors:
 - Daniel J. B. Smith
 - Guilhem Doulcier

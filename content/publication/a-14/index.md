@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[A14] Interpreting Heritability Causally"
+title: "14. Interpreting Heritability Causally"
 authors:
 - Kate E. Lynch
 - admin

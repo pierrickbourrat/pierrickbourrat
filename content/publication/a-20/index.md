@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[A20] Variation of information as a measure of one-to-one causal specificity"
+title: "20. Variation of information as a measure of one-to-one causal specificity"
 authors:
 - admin
 - 

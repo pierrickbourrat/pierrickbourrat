@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[A30] Fidelity and the grain problem in cultural evolution"
+title: "30. Fidelity and the grain problem in cultural evolution"
 authors:
 - Mathieu Charbonneau
 - admin

@@ -1,5 +1,5 @@
 ---
-title: "[T3] Reconceptualising Evolution by Natural Selection"
+title: "3. Reconceptualising Evolution by Natural Selection"
 authors:
 - Pierrick Bourrat
 date: '2014-01-01'

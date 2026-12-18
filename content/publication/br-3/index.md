@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[BR3] Review of 'Inheritance Systems and the Extended Evolutionary Synthesis,' by Eva Jablonka and Marion Lamb"
+title: "3. Review of 'Inheritance Systems and the Extended Evolutionary Synthesis,' by Eva Jablonka and Marion Lamb"
 authors:
 - admin
 - 

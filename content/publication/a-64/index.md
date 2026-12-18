@@ -1,5 +1,5 @@
 ---
-title: "[A64] Is evidence regarding population level genetic causation also evidence regarding individual-level genetic causation?"
+title: "64. Is evidence regarding population level genetic causation also evidence regarding individual-level genetic causation?"
 authors:
 - Riin Kõiv
 - admin

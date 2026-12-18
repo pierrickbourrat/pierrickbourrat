@@ -1,5 +1,5 @@
 ---
-title: "[A54] Are Biology Experts and Novices Function Pluralists?"
+title: "54. Are Biology Experts and Novices Function Pluralists?"
 authors:
 - Andrew J. Roberts
 - admin

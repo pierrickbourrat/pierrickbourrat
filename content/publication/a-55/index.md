@@ -1,5 +1,5 @@
 ---
-title: "[A55] Stability of Ecologically Scaffolded Traits during Evolutionary Transitions in Individuality"
+title: "55. Stability of Ecologically Scaffolded Traits during Evolutionary Transitions in Individuality"
 authors:
 - Guilhem Doulcier
 - Peter Takacs

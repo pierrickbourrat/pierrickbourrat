@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/ 
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "[A44] What is the price of using the Price equation in ecology?"
+title: "44. What is the price of using the Price equation in ecology?"
 authors:
  - admin
  - William Godsoe
