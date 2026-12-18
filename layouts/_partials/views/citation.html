@@ -2,7 +2,7 @@
 {{ $num := "" }}{{ with findRE `^[0-9]+\.` $item.Title }}{{ $num = index . 0 }}{{ end }}
 {{ $title := replaceRE `^[0-9]+\.\s*` "" $item.Title }}
 {{ $year_value := $item.Params.event_start | default $item.Date }}
-{{ $year := (time $year_value).Format "2006" }}
+{{ $year := $item.Params.display_year | default ((time $year_value).Format "2006") }}
 {{ $has_attachments := partial "functions/has_attachments" $item }}
 {{ $pub := partial "functions/resolve_publication.html" $item }}
 {{ $top_award := "" }}
