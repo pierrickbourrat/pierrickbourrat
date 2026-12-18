@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "4. Review of 'Biological Individuality. Cambridge Elements in the Philosophy of Biology,' by Alison K. McConwell"
+title: "[BR4] Review of 'Biological Individuality. Cambridge Elements in the Philosophy of Biology,' by Alison K. McConwell"
 authors:
 - admin
 - 
@@ -49,7 +49,7 @@ publication_types: [book_review]
 publication: "_The Quarterly Review of Biology_, 99(4), p. 233"
 publication_short: ""
 
-doi: ""
+doi: "10.1086/733296"
 
 abstract: ""
 

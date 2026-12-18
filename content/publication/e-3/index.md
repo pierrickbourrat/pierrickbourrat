@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "3. Adaptations: Product of Evolution"
+title: "[E3] Adaptations: Product of Evolution"
 authors:
 - admin
 - 
@@ -48,7 +48,7 @@ publication_types: [encyclopedia_article]
 publication: "_Springer International Publishing_"
 publication_short: ""
 
-doi: ""
+doi: "10.1007/978-3-319-16999-6_2106-1"
 
 abstract: ""
 

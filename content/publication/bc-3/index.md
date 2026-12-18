@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "3. Origins and evolution of religion from a Darwinian point of view: Synthesis of different theories"
+title: "[BC3] Origins and evolution of religion from a Darwinian point of view: Synthesis of different theories"
 authors:
 - admin
 - 
@@ -47,7 +47,7 @@ publication_types: [book_section]
 publication: " In T. Heams, P. Huneman, G. Lecointre, & M. Silberstein (Eds.), _Handbook of Evolutionary Thinking in the Sciences_ (pp. 761–780)"
 publication_short: ""
 
-doi: ""
+doi: "10.1007/978-94-017-9014-7_36"
 
 abstract: ""
 

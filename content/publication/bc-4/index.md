@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "4. Supernatural Beliefs and the Evolution of Cooperation"
+title: "[BC4] Supernatural Beliefs and the Evolution of Cooperation"
 authors:
 - admin
 - Viciana, Hugo
@@ -47,7 +47,7 @@ publication_types: [book_section]
 publication: "In J. R. Liddle & T. K. Shackelford (Eds.), _The Oxford Handbook of Evolutionary Psychology and Religion_ (pp. 296–314)"
 publication_short: ""
 
-doi: ""
+doi: "10.1093/oxfordhb/9780199397747.013.23"
 
 abstract: ""
 

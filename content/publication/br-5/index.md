@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "5. Review of 'Philosophy, History and Biology: Essays in Honour of Jean Gayon,' edited by  P.-O. Méthot."
+title: "[BR5] Review of 'Philosophy, History and Biology: Essays in Honour of Jean Gayon,' edited by  P.-O. Méthot."
 authors:
 - admin
 - 
@@ -49,7 +49,7 @@ publication_types: [book_review]
 publication: "_Philosophiques_, 51(1), pp. 271-274"
 publication_short: ""
 
-doi: ""
+doi: "10.7202/1117040ar"
 
 abstract: ""
 

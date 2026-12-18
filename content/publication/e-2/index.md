@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "2. Genetic Relatedness"
+title: "[E2] Genetic Relatedness"
 authors:
 - admin
 - 
@@ -50,7 +50,7 @@ publication_types: [encyclopedia_article]
 publication: "In T. K. Shackelford & V. A. Weekes-Shackelford (Eds.), _Encyclopedia of Evolutionary Psychological Science_, Springer"
 publication_short: ""
 
-doi: ""
+doi: "10.1007/978-3-319-16999-6_1358-1"
 
 abstract: ""
 

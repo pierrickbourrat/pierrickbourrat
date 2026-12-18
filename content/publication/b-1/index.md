@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "1. Facts, Conventions, and the Levels of Selection"
+title: "[B1] Facts, Conventions, and the Levels of Selection"
 authors:
 - admin
 - 
@@ -47,7 +47,7 @@ publication_types: [book]
 publication: "_Cambridge University Press_"
 publication_short: ""
 
-doi: "DOI: 10.1017/9781108885812"
+doi: "10.1017/9781108885812"
 
 abstract: "Debates concerning the units and levels of selection have persisted for over fifty years. One major question in this literature is whether units and levels of selection are genuine, in the sense that they are objective features of the world, or merely reflect the interests and goals of an observer. Scientists and philosophers have proposed a range of answers to this question. This Element introduces this literature and proposes a novel contribution. It defends a realist stance and offers a way of delineating genuine levels of selection by invoking the notion of a functional unit."
 

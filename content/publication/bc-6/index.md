@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "6. In what sense can there be conflict between the levels of selection?"
+title: "[BC6] In what sense can there be conflict between the levels of selection?"
 authors:
 - admin
 
@@ -46,7 +46,7 @@ publication_types: [book_section]
 publication: "In  Ågren, J. Arvid and Patten, Manus M. (Eds.), _The Paradox of the Organism: Adaptation and Internal Conflict_, Harvard University Press (pp. 32-52)"
 publication_short: ""
 
-doi: ""
+doi: "10.4159/9780674302068-003"
 
 abstract: ""
 

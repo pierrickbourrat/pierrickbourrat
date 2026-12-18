@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 # to have my name highlighted in publication use "admin" for author instead of Pierrick Bourrat
 
-title: "1. L’évolution de la religion d’un point de vue darwinien: Synthèse des différentes théories"
+title: "[BC1] L’évolution de la religion d’un point de vue darwinien: Synthèse des différentes théories"
 authors:
 - admin
 - 
@@ -47,7 +47,7 @@ publication_types: [book_section]
 publication: "In T. Heams, P. Huneman, G. Lecointre, & M. Silberstein (Eds.). _Les Mondes Darwiniens_ (pp. 1125–1258)"
 publication_short: ""
 
-doi: ""
+doi: "10.3917/edmat.heams.2011.02.1091"
 
 abstract: ""
 
