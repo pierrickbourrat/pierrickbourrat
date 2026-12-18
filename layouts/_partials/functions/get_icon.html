@@ -9,9 +9,8 @@
 
 {{- if eq .name "sparkles" -}}
   {{/* Site override: the biography block hardcodes "sparkles" for Interests.
-       Render levels of individuality instead: nested circles containing
-       three smaller circles. */}}
-  {{ $icon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.75"/><circle cx="9.5" cy="10.25" r="1.35"/><circle cx="14.5" cy="10.25" r="1.35"/><circle cx="12" cy="14.75" r="1.35"/></svg>` }}
+       Render a Darwin tree instead. */}}
+  {{ $icon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M12 21v-8"/><path d="M12 13c0-3-3.5-3-5-6"/><path d="M12 13c0-3.5 4-4 5.5-7"/><path d="M7 7C5.5 6 5 4.5 5.3 3"/><path d="M7 7c1.5-.5 2.5-1.7 2.7-3.2"/><path d="M17.5 6c1.5-1 2-2.5 1.7-4"/><path d="M17.5 6c-1.5-.5-2.5-1.7-2.7-3.2"/><g fill="currentColor" stroke="none"><circle cx="5.3" cy="2.8" r="1.1"/><circle cx="9.8" cy="3.6" r="1.1"/><circle cx="14.7" cy="2.6" r="1.1"/><circle cx="19.3" cy="1.8" r="1.1"/></g></svg>` }}
 {{- else if eq $pack "emoji" -}}
   {{/* Handle emoji pack: convert name to :name: format and emojify */}}
   {{ $wrapped := cond (hasPrefix $name ":") $name (printf ":%s:" $name) }}
