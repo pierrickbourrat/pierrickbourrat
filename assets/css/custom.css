@@ -17,3 +17,22 @@ section.pub-title + section#section-collection .sm\:mt-20 {
 div.mb-12:has(> div.prose .bio-text) > div.flex.items-center {
   display: none !important;
 }
+
+/* Publications: remove big gap between heading and list */
+#section-markdown:has(+ #section-publications-categorized) { padding-bottom: 0 !important; }
+#section-markdown:has(+ #section-publications-categorized) .mb-6 { margin-bottom: 0 !important; }
+#section-publications-categorized { padding-top: 0.5rem !important; }
+#section-publications-categorized h2:first-of-type { margin-top: 0.5rem !important; }
+/* Education cards smaller */
+#section-resume-biography-3 .grid { gap: 1rem !important; }
+#section-resume-biography-3 .grid > div { padding: 1rem !important; }
+#section-resume-biography-3 .grid p.text-xl { font-size: 1.05rem !important; line-height: 1.35 !important; }
+#section-resume-biography-3 .grid .w-12 { width: 2.5rem !important; height: 2.5rem !important; }
+/* Mobile cards: less double padding, tighter gaps */
+@media (max-width: 767px) {
+  #section-content-collection .container { padding-left: 0.25rem !important; padding-right: 0.25rem !important; }
+  #section-content-collection .grid { gap: 1.25rem !important; }
+  #section-content-collection article, #section-content-collection [role="article"] { }
+  #section-content-collection .p-8 { padding: 1.25rem !important; }
+  #section-resume-biography-3 .grid { grid-template-columns: 1fr !important; }
+}
