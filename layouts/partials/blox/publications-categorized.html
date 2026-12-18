@@ -1,6 +1,6 @@
 {{/* Publications grouped by category (as on CV), numbers strictly
      decreasing within each category, number before authors (citation view). */}}
-{{ $categories := slice "Journal Articles" "Book Chapters" "Book Reviews" "Book" "Encyclopedia Entries" "Commentaries" "Other" "Thesis" }}
+{{ $categories := slice "Book" "Journal Articles" "Book Chapters" "Encyclopedia Entries" "Thesis" "Book Reviews" "Commentaries" "Other" }}
 {{ $pubs := where site.RegularPages "Section" "publication" }}
 <div class="mx-auto container max-w-6xl px-4">
   {{ range $cat := $categories }}
