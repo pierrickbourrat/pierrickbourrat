@@ -39,3 +39,8 @@ div.mb-12:has(> div.prose .bio-text) > div.flex.items-center {
 /* Homepage: reduce gap between navbar and picture/text */
 .resume-biography { padding-top: 1.5rem !important; }
 @media (min-width: 768px) { .resume-biography { padding-top: 2rem !important; } }
+/* Footer: no blank gap between share icons / social icons and copyright
+   (icons kept). Footer template has mt-24 and social row py-4. */
+.page-footer footer { margin-top: 0.5rem !important; }
+.page-footer footer .py-4 { padding-top: 0.25rem !important; padding-bottom: 0.25rem !important; }
+.page-footer footer .powered-by { margin-top: 0 !important; }
