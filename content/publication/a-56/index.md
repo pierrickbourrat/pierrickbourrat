@@ -1,6 +1,5 @@
 ---
-title: "[A56] 'Evolvability: Filling the Explanatory Gap between Adaptedness and the Long-Term
-  Mathematical Conception of Fitness'
+title: "[A56] 'Evolvability: Filling the Explanatory Gap between Adaptedness and the Long-Term Mathematical Conception of Fitness'"
 authors:
 - admin
 - Katie Deaven

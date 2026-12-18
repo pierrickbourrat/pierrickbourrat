@@ -1,5 +1,5 @@
 ---
-title: "[A60] Reproducees, reproducers, and Darwinian individuals
+title: "[A60] Reproducees, reproducers, and Darwinian individuals"
 authors:
 - admin
 date: '2025'
