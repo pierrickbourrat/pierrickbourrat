@@ -11,3 +11,9 @@ section.pub-title + section#section-collection .mt-16 {
 section.pub-title + section#section-collection .sm\:mt-20 {
   margin-top: 0.0rem !important;  /* Override responsive variant */
 }
+/* No "Professional Summary" heading: the pre-Kit homepage had no heading
+   above the bio text. Hide the Kit block's default heading row (icon + h2)
+   in the bio section only; Education/Interests headings stay. */
+div.mb-12:has(> div.prose .bio-text) > div.flex.items-center {
+  display: none !important;
+}

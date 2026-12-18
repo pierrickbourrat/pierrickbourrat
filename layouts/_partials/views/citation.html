@@ -8,7 +8,7 @@
 {{ $top_award := "" }}
 {{ with $item.Params.awards }}{{ $top_award = index . 0 }}{{ end }}
 
-<div class="pub-list-item view-citation" style="margin-bottom: 1rem">
+<div class="pub-list-item view-citation text-base sm:text-lg leading-relaxed" style="margin-bottom: 1rem">
   <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
 
   {{/* APA Style */}}
