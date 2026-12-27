@@ -12,7 +12,7 @@ sections:
         text: Download CV
         url: uploads/resume.pdf
       headings:
-        about: "\u00a0"
+        about: ''
         education: ''
         interests: ''
     design:
