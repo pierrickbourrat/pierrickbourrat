@@ -6,9 +6,9 @@
 .pubnav{position:fixed;z-index:60;opacity:0;pointer-events:none;transform:translateY(-8px);transition:opacity .35s,transform .35s;font-family:inherit}
 .pubnav.on{opacity:1;pointer-events:auto;transform:none}
 .pubnav.idle{opacity:0;pointer-events:auto}
-.pubnav-bar{top:76px;left:50%;transform:translate(-50%,-8px);display:flex;gap:.45rem;align-items:center;max-width:min(96vw,1180px);padding:.45rem .55rem;border-radius:9999px;background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border:1px solid rgba(120,120,130,.28);box-shadow:0 8px 30px rgba(0,0,0,.14)}
+.pubnav-bar{top:76px;left:50%;transform:translate(-50%,-8px);display:flex;gap:.45rem;align-items:center;max-width:min(96vw,1180px);padding:.45rem .55rem;border-radius:9999px;background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4);border:1px solid rgba(120,120,130,.28);box-shadow:0 8px 30px rgba(0,0,0,.14)}
 .pubnav-bar.on{transform:translate(-50%,0)}
-html.dark .pubnav-bar,html.dark .pubnav-pill{background:rgba(24,24,27,.62);border-color:rgba(255,255,255,.16);color:#fafafa}
+html.dark .pubnav-bar,html.dark .pubnav-pill{background:rgba(24,24,27,.9);border-color:rgba(255,255,255,.16);color:#fafafa}
 .pubnav-bar input{border:0;background:transparent;outline:0;font:inherit;font-size:.9rem;width:130px;flex:none;color:inherit;padding:.25rem .4rem}
 .pubnav-types-wrap{position:relative;flex:1;min-width:0;display:flex;align-items:center;gap:.15rem}
 .pubnav-types{display:flex;gap:.3rem;overflow-x:auto;scrollbar-width:none;cursor:grab;padding:.1rem .2rem;scroll-behavior:smooth}
@@ -25,7 +25,7 @@ html.dark .pubnav-bar,html.dark .pubnav-pill{background:rgba(24,24,27,.62);borde
 .pubnav-chip.active{background:#18181b;color:#fff;border-color:#18181b}
 html.dark .pubnav-chip.active{background:#fafafa;color:#18181b}
 .pubnav-count{font-size:.78rem;opacity:.65;white-space:nowrap;padding-right:.3rem}
-.pubnav-pill{right:14px;top:50%;transform:translate(8px,-50%);display:flex;flex-direction:column;gap:.15rem;max-height:72vh;overflow-y:auto;scrollbar-width:none;padding:.5rem .35rem;border-radius:9999px;background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border:1px solid rgba(120,120,130,.28);box-shadow:0 8px 30px rgba(0,0,0,.14)}
+.pubnav-pill{right:14px;top:50%;transform:translate(8px,-50%);display:flex;flex-direction:column;gap:.15rem;max-height:72vh;overflow-y:auto;scrollbar-width:none;padding:.5rem .35rem;border-radius:9999px;background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4);border:1px solid rgba(120,120,130,.28);box-shadow:0 8px 30px rgba(0,0,0,.14)}
 .pubnav-pill.on{transform:translate(0,-50%)}
 .pubnav-pill::-webkit-scrollbar{display:none}
 .pubnav-pill a{color:inherit;text-decoration:none;font-size:.78rem;font-variant-numeric:tabular-nums;text-align:center;padding:.28rem .55rem;border-radius:9999px;opacity:.7;white-space:nowrap}
@@ -102,9 +102,18 @@ document.addEventListener('DOMContentLoaded',function(){
  var allItems=[];groups.forEach(function(g){g.items.forEach(function(i){allItems.push(i)})});
  // only offer types present
  types=types.filter(function(t){return t==='All'||allItems.some(function(i){return i.dataset.pubType===t})});
+ // Markers in document order for the active year: year headings (TMB) plus
+ // every entry. On the personal site entries are grouped by type, not year,
+ // so the active year is that of the last entry above the reading line.
+ var markers=[];
+ groups.forEach(function(g){
+  if(g.heading.tagName==='H3')markers.push({el:g.heading,g:g});
+  g.items.forEach(function(i){markers.push({el:i,g:g})});
+ });
+ markers.sort(function(a,b){return (a.el.compareDocumentPosition(b.el)&Node.DOCUMENT_POSITION_FOLLOWING)?-1:1});
 
  var bar=document.createElement('div');bar.className='pubnav pubnav-bar';bar.setAttribute('role','search');
- bar.innerHTML='<input type="search" placeholder="Search publications…" aria-label="Search publications"><div class="pubnav-types-wrap"><button class="pubnav-arrow" aria-label="Scroll filters left">‹</button><div class="pubnav-types"></div><button class="pubnav-arrow" aria-label="Scroll filters right">›</button></div><span class="pubnav-count"></span>';
+ bar.innerHTML='<input type="search" placeholder="Search…" aria-label="Search publications"><div class="pubnav-types-wrap"><button class="pubnav-arrow" aria-label="Scroll filters left">‹</button><div class="pubnav-types"></div><button class="pubnav-arrow" aria-label="Scroll filters right">›</button></div><span class="pubnav-count"></span>';
  var typesEl=bar.querySelector('.pubnav-types'),input=bar.querySelector('input'),countEl=bar.querySelector('.pubnav-count');
  var activeType='All';
  types.forEach(function(t){
@@ -191,7 +200,7 @@ document.addEventListener('DOMContentLoaded',function(){
   inZone=filtering()||(r.top<window.innerHeight*0.55&&!!last&&last.bottom>120);
   if(inZone)wake();else{clearTimeout(idleTimer);render()}
   var current=null;
-  groups.forEach(function(g){if(g.link.style.display!=='none'&&g.heading.getBoundingClientRect().top<window.innerHeight*0.45)current=g});
+  markers.forEach(function(m){if(m.g.link.style.display!=='none'&&m.el.style.display!=='none'&&m.el.getBoundingClientRect().top<window.innerHeight*0.45)current=m.g});
   groups.forEach(function(g){g.link.classList.toggle('active',g===current)});
   if(current&&current!==lastCurrent){lastCurrent=current;current.link.scrollIntoView({block:'nearest',inline:'nearest'})}
   updateArrows();
