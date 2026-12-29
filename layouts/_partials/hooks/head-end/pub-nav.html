@@ -76,7 +76,7 @@ document.addEventListener('DOMContentLoaded',function(){
   });
   order.sort(function(a,b){if(a==='Forthcoming')return-1;if(b==='Forthcoming')return 1;return b.localeCompare(a)});
   groups=order.map(function(y){return byYear[y]});
-  anchor=document.querySelector('h1')||groups[0].heading;
+  anchor=document.querySelector('h2[data-pub-cat]')||groups[0].heading;
   types=['All'].concat(types);
  }
  if(!groups.length||!anchor)return;
