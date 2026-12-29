@@ -32,6 +32,11 @@ html.dark .pubnav-chip.active{background:#fafafa;color:#18181b}
 .pubnav-pill a:hover{opacity:1;background:rgba(127,127,127,.16)}
 .pubnav-pill a.active{opacity:1;background:#18181b;color:#fff;font-weight:700}
 html.dark .pubnav-pill a.active{background:#fafafa;color:#18181b}
+.pubnav-indicator{position:fixed;z-index:61;top:76px;right:14px;display:none;align-items:center;gap:.35rem;padding:.32rem .45rem .32rem .7rem;border-radius:9999px;background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4);border:1px solid rgba(120,120,130,.28);box-shadow:0 8px 30px rgba(0,0,0,.14);font:inherit;font-size:.78rem;cursor:pointer;color:inherit}
+html.dark .pubnav-indicator{background:rgba(24,24,27,.9);border-color:rgba(255,255,255,.16);color:#fafafa}
+.pubnav-indicator.show{display:flex}
+.pubnav-indicator .x{border:0;background:rgba(127,127,127,.18);color:inherit;border-radius:9999px;width:20px;height:20px;line-height:1;cursor:pointer;font:inherit;padding:0}
+@media (max-width:899px){.pubnav-indicator{top:64px}}
 .pubnav-none{display:none;font-style:italic;opacity:.7;margin:1rem 0}
 @media (max-width:899px){
  .pubnav-bar{top:64px;width:94vw;flex-wrap:wrap;border-radius:1.1rem}
@@ -153,6 +158,9 @@ document.addEventListener('DOMContentLoaded',function(){
  var none=document.createElement('p');none.className='pubnav-none';none.textContent='No publications match.';
  anchor.parentNode.insertBefore(none,anchor.nextSibling);
  document.body.appendChild(bar);document.body.appendChild(pill);
+ var indicator=document.createElement('button');indicator.className='pubnav-indicator';indicator.setAttribute('aria-label','Show publication filters');
+ indicator.innerHTML='<span></span><span class="x" role="button" aria-label="Clear filter">×</span>';
+ document.body.appendChild(indicator);
 
  function apply(){
   var q=norm(input.value.trim()),shown=0;
@@ -175,31 +183,36 @@ document.addEventListener('DOMContentLoaded',function(){
   countEl.textContent=shown+' / '+allItems.length;
   none.style.display=shown?'none':'block';
   pill.style.display=groups.some(function(g){return g.link.style.display!=='none'})?'':'none';
-  onScroll();
+  onScroll();render();
  }
  input.addEventListener('input',apply);input.addEventListener('keydown',function(e){if(e.key==='Escape'){input.value='';activeType='All';typesEl.querySelectorAll('.pubnav-chip').forEach(function(c,i){c.classList.toggle('active',i===0)});input.blur();apply()}});apply();
 
- var inZone=false,idle=false,idleTimer=null,lastCurrent=null;
+ var inZone=false,idle=false,idleTimer=null,lastCurrent=null,forced=false;
  function filtering(){return activeType!=='All'||input.value.trim()!==''}
  var canHover=window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches;
  function held(){
-  if(filtering()||document.activeElement===input)return true;
-  if(canHover&&(bar.matches(':hover')||pill.matches(':hover')))return true;
+  // Filter/search active does NOT hold the bar (clicking Thesis must still
+  // auto-hide); a tiny indicator remains instead. Hover does not hold
+  // either: a cursor parked over the bar after a click kept it forever.
+  if(document.activeElement===input)return true;
   var ae=document.activeElement;
   return !!ae&&ae!==document.body&&(bar.contains(ae)||pill.contains(ae))&&ae.matches&&ae.matches(':focus-visible');
  }
  function render(){
-  bar.classList.toggle('on',inZone&&!idle);pill.classList.toggle('on',inZone&&!idle);
-  bar.classList.toggle('idle',inZone&&idle);pill.classList.toggle('idle',inZone&&idle);
+  var show=(inZone||forced)&&!idle;
+  bar.classList.toggle('on',show);pill.classList.toggle('on',show);
+  bar.classList.toggle('idle',(inZone||forced)&&idle);pill.classList.toggle('idle',(inZone||forced)&&idle);
+  indicator.classList.toggle('show',filtering()&&!show);
+  if(filtering())indicator.querySelector('span').textContent=(activeType!=='All'?activeType.replace('Journal Articles','Articles').replace('Book Chapters','Chapters').replace('Book Reviews','Reviews').replace('Encyclopedia Entries','Encyclopedia'):'Search')+' · '+countEl.textContent;
  }
  function scheduleHide(){
   clearTimeout(idleTimer);
   idleTimer=setTimeout(function(){
    if(!inZone)return;
-   if(!held()){idle=true;render()}else scheduleHide();
+   if(!held()){idle=true;forced=false;render()}else scheduleHide();
   },held()?600:2600);
  }
- function wake(){if(!inZone)return;idle=false;render();scheduleHide()}
+ function wake(){if(!inZone&&!forced)return;idle=false;render();scheduleHide()}
  function onScroll(){
   var r=anchor.getBoundingClientRect();
   var vis=allItems.filter(function(i){return i.style.display!=='none'});
@@ -222,6 +235,12 @@ document.addEventListener('DOMContentLoaded',function(){
   el.addEventListener('mouseenter',function(){if(canHover)wake()});el.addEventListener('mouseleave',scheduleHide);
   el.addEventListener('focusin',wake);el.addEventListener('focusout',scheduleHide);
   el.addEventListener('touchstart',wake,{passive:true});
+ });
+ indicator.addEventListener('click',function(e){
+  if(e.target.classList.contains('x')){
+   input.value='';activeType='All';typesEl.querySelectorAll('.pubnav-chip').forEach(function(c,i){c.classList.toggle('active',i===0)});
+   forced=true;apply();wake();
+  }else{forced=true;idle=false;render();scheduleHide()}
  });
  document.addEventListener('touchstart',function(){if(inZone)wake()},{passive:true});
  window.addEventListener('scroll',onScroll,{passive:true});
