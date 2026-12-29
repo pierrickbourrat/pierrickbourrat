@@ -34,9 +34,18 @@ html.dark .pubnav-pill a.active{background:#fafafa;color:#18181b}
 document.addEventListener('DOMContentLoaded',function(){
  var groups=[],anchor=null,types=[];
  function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
- function inferType(text,section){
+ function titleOf(li){
+  // Title only: link text when present, else text after (year). up to the
+  // italic venue. Journal names (e.g. Review of Philosophy and Psychology,
+  // Quarterly Review of Biology) must never trigger the Reviews type.
+  var a=li.querySelector('a');if(a)return a.textContent.trim();
+  var s='';for(var i=0;i<li.childNodes.length;i++){var n=li.childNodes[i];if(n.nodeName==='I'||n.nodeName==='EM')break;s+=n.textContent}
+  return s.replace(/^.*?\((?:\d{4}|forthcoming)\)\.\s*/i,'').trim();
+ }
+ function inferType(li,section){
+  var text=li.textContent,title=titleOf(li);
   if(section==='Forthcoming'||/\(forthcoming\)/i.test(text))return'Forthcoming';
-  if(/(^|\.\s)review of\b/i.test(text)||/\breview of\b[^.]*\.\s*$/.test(text))return'Reviews';
+  if(/(^|[.?!,:]\s*)(essay review|survey review|book review|review symposium|review essay|review of)\b/i.test(title)||/^\s*(a|an)\s+review of\b/i.test(title)||/\bessay review (on|of)\b/i.test(title))return'Reviews';
   if(/\(eds?\.\)|edited by|essays in honor|handbook of|companion to/i.test(text))return'Chapters';
   return'Articles';
  }
@@ -54,7 +63,7 @@ document.addEventListener('DOMContentLoaded',function(){
     if(items.length)groups.push({heading:h,label:label,items:items});
    });
    anchor=pubH2||(groups[0]&&groups[0].heading);
-   groups.forEach(function(g){g.items.forEach(function(li){li.dataset.pubType=inferType(li.textContent,g.label)})});
+   groups.forEach(function(g){g.items.forEach(function(li){li.dataset.pubType=inferType(li,g.label)})});
    types=['All','Articles','Chapters','Reviews','Forthcoming'];
   }
  }
@@ -126,13 +135,19 @@ document.addEventListener('DOMContentLoaded',function(){
   });
   countEl.textContent=shown+' / '+allItems.length;
   none.style.display=shown?'none':'block';
+  pill.style.display=groups.some(function(g){return g.link.style.display!=='none'})?'':'none';
+  onScroll();
  }
  input.addEventListener('input',apply);apply();
 
  function onScroll(){
   var r=anchor.getBoundingClientRect();
-  var last=allItems[allItems.length-1].getBoundingClientRect();
-  var on=r.top<window.innerHeight*0.55&&last.bottom>120;
+  var vis=allItems.filter(function(i){return i.style.display!=='none'});
+  var last=vis.length?vis[vis.length-1].getBoundingClientRect():null;
+  // While a type filter or search is active the bar must stay reachable
+  // however short the filtered list is, or there is no way back to All.
+  var filtering=activeType!=='All'||input.value.trim()!=='';
+  var on=filtering||(r.top<window.innerHeight*0.55&&last&&last.bottom>120);
   bar.classList.toggle('on',on);pill.classList.toggle('on',on);
   var current=null;
   groups.forEach(function(g){if(g.link.style.display!=='none'&&g.heading.getBoundingClientRect().top<window.innerHeight*0.45)current=g});
