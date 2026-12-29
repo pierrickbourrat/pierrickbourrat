@@ -1,0 +1,144 @@
+<!-- Publication navigation 2026-12-29: frosted pill year nav + search +
+     type filter, built in browser from existing headings/entries.
+     Appears only after scrolling to publications. Content unchanged;
+     removing this file removes it. -->
+<style>
+.pubnav{position:fixed;z-index:60;opacity:0;pointer-events:none;transform:translateY(-8px);transition:opacity .35s,transform .35s;font-family:inherit}
+.pubnav.on{opacity:1;pointer-events:auto;transform:none}
+.pubnav-bar{top:76px;left:50%;transform:translate(-50%,-8px);display:flex;gap:.45rem;align-items:center;max-width:min(94vw,860px);padding:.45rem .55rem;border-radius:9999px;background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border:1px solid rgba(120,120,130,.28);box-shadow:0 8px 30px rgba(0,0,0,.14)}
+.pubnav-bar.on{transform:translate(-50%,0)}
+html.dark .pubnav-bar,html.dark .pubnav-pill{background:rgba(24,24,27,.62);border-color:rgba(255,255,255,.16);color:#fafafa}
+.pubnav-bar input{border:0;background:transparent;outline:0;font:inherit;font-size:.9rem;width:150px;color:inherit;padding:.25rem .4rem}
+.pubnav-types{display:flex;gap:.3rem;overflow-x:auto;scrollbar-width:none}
+.pubnav-types::-webkit-scrollbar{display:none}
+.pubnav-chip{flex:none;border:1px solid rgba(120,120,130,.35);background:transparent;color:inherit;border-radius:9999px;padding:.22rem .65rem;font:inherit;font-size:.8rem;cursor:pointer;white-space:nowrap}
+.pubnav-chip.active{background:#18181b;color:#fff;border-color:#18181b}
+html.dark .pubnav-chip.active{background:#fafafa;color:#18181b}
+.pubnav-count{font-size:.78rem;opacity:.65;white-space:nowrap;padding-right:.3rem}
+.pubnav-pill{right:14px;top:50%;transform:translate(8px,-50%);display:flex;flex-direction:column;gap:.15rem;max-height:72vh;overflow-y:auto;scrollbar-width:none;padding:.5rem .35rem;border-radius:9999px;background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border:1px solid rgba(120,120,130,.28);box-shadow:0 8px 30px rgba(0,0,0,.14)}
+.pubnav-pill.on{transform:translate(0,-50%)}
+.pubnav-pill::-webkit-scrollbar{display:none}
+.pubnav-pill a{color:inherit;text-decoration:none;font-size:.78rem;font-variant-numeric:tabular-nums;text-align:center;padding:.28rem .55rem;border-radius:9999px;opacity:.7;white-space:nowrap}
+.pubnav-pill a:hover{opacity:1;background:rgba(127,127,127,.16)}
+.pubnav-pill a.active{opacity:1;background:#18181b;color:#fff;font-weight:700}
+html.dark .pubnav-pill a.active{background:#fafafa;color:#18181b}
+.pubnav-none{display:none;font-style:italic;opacity:.7;margin:1rem 0}
+@media (max-width:899px){
+ .pubnav-bar{top:64px;width:94vw;flex-wrap:wrap;border-radius:1.1rem}
+ .pubnav-bar input{flex:1;width:auto;min-width:110px}
+ .pubnav-pill{right:50%;top:auto;bottom:12px;transform:translate(50%,8px);flex-direction:row;max-width:94vw;max-height:none;overflow-x:auto}
+ .pubnav-pill.on{transform:translate(50%,0)}
+}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+ var groups=[],anchor=null,types=[];
+ function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+ function inferType(text,section){
+  if(section==='Forthcoming'||/\(forthcoming\)/i.test(text))return'Forthcoming';
+  if(/(^|\.\s)review of\b/i.test(text)||/\breview of\b[^.]*\.\s*$/.test(text))return'Reviews';
+  if(/\(eds?\.\)|edited by|essays in honor|handbook of|companion to/i.test(text))return'Chapters';
+  return'Articles';
+ }
+ // TMB: year h3 headings + li entries
+ var prose=document.querySelector('article main .prose[data-pagefind-body]')||document.querySelector('.prose');
+ if(prose){
+  var pubH2=null;prose.querySelectorAll('h2').forEach(function(h){if(h.textContent.trim()==='Publications')pubH2=h});
+  var isPub=/\/publications\/?$/.test(location.pathname);
+  if(isPub||pubH2){
+   prose.querySelectorAll('h3').forEach(function(h){
+    var label=h.textContent.trim();if(!/^(Forthcoming|Undated|\d{4})$/.test(label))return;
+    if(pubH2&&!(pubH2.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING))return;
+    var items=[],n=h.nextElementSibling;
+    while(n&&!/^H[23]$/.test(n.tagName)){if(n.tagName==='UL')n.querySelectorAll(':scope > li').forEach(function(li){items.push(li)});n=n.nextElementSibling}
+    if(items.length)groups.push({heading:h,label:label,items:items});
+   });
+   anchor=pubH2||(groups[0]&&groups[0].heading);
+   groups.forEach(function(g){g.items.forEach(function(li){li.dataset.pubType=inferType(li.textContent,g.label)})});
+   types=['All','Articles','Chapters','Reviews','Forthcoming'];
+  }
+ }
+ // Personal: category h2 + .pub-list-item, year from entry text
+ if(!groups.length&&/\/publication\/?$/.test(location.pathname)){
+  var byYear={},order=[];
+  document.querySelectorAll('h2').forEach(function(h){
+   var cat=h.textContent.trim(),n=h.nextElementSibling,items=[];
+   while(n&&n.tagName!=='H2'){if(n.classList&&n.classList.contains('pub-list-item'))items.push(n);n=n.nextElementSibling}
+   items.forEach(function(it){
+    it.dataset.pubType=cat;
+    var m=it.textContent.match(/\((\d{4}|forthcoming)\)/i),y=m?m[1]:'Undated';
+    if(y.toLowerCase()==='forthcoming')y='Forthcoming';
+    if(!byYear[y]){byYear[y]={heading:it,label:y,items:[],cats:[]};order.push(y)}
+    byYear[y].items.push(it);
+   });
+   if(items.length&&types.indexOf(cat)<0)types.push(cat);
+   h.dataset.pubCat=cat;
+  });
+  order.sort(function(a,b){if(a==='Forthcoming')return-1;if(b==='Forthcoming')return 1;return b.localeCompare(a)});
+  groups=order.map(function(y){return byYear[y]});
+  anchor=document.querySelector('h1')||groups[0].heading;
+  types=['All'].concat(types);
+ }
+ if(!groups.length||!anchor)return;
+ var allItems=[];groups.forEach(function(g){g.items.forEach(function(i){allItems.push(i)})});
+ // only offer types present
+ types=types.filter(function(t){return t==='All'||allItems.some(function(i){return i.dataset.pubType===t})});
+
+ var bar=document.createElement('div');bar.className='pubnav pubnav-bar';bar.setAttribute('role','search');
+ bar.innerHTML='<input type="search" placeholder="Search publications…" aria-label="Search publications"><div class="pubnav-types"></div><span class="pubnav-count"></span>';
+ var typesEl=bar.querySelector('.pubnav-types'),input=bar.querySelector('input'),countEl=bar.querySelector('.pubnav-count');
+ var activeType='All';
+ types.forEach(function(t){
+  var b=document.createElement('button');b.className='pubnav-chip'+(t==='All'?' active':'');b.textContent=t.replace('Journal Articles','Articles').replace('Book Chapters','Chapters').replace('Book Reviews','Reviews').replace('Encyclopedia Entries','Encyclopedia');
+  b.onclick=function(){activeType=t;typesEl.querySelectorAll('.pubnav-chip').forEach(function(c){c.classList.remove('active')});b.classList.add('active');apply()};
+  typesEl.appendChild(b);
+ });
+ var pill=document.createElement('nav');pill.className='pubnav pubnav-pill';pill.setAttribute('aria-label','Publications by year');
+ groups.forEach(function(g){
+  g.heading.id=g.heading.id||('pub-year-'+g.label.toLowerCase());
+  g.heading.style.scrollMarginTop='140px';
+  var a=document.createElement('a');a.href='#'+g.heading.id;a.textContent=g.label==='Forthcoming'?'Forth.':g.label;
+  a.title=g.label+' ('+g.items.length+')';g.link=a;
+  a.onclick=function(e){e.preventDefault();g.heading.scrollIntoView({behavior:'smooth'})};
+  pill.appendChild(a);
+ });
+ var none=document.createElement('p');none.className='pubnav-none';none.textContent='No publications match.';
+ anchor.parentNode.insertBefore(none,anchor.nextSibling);
+ document.body.appendChild(bar);document.body.appendChild(pill);
+
+ function apply(){
+  var q=norm(input.value.trim()),shown=0;
+  allItems.forEach(function(it){
+   var ok=(activeType==='All'||it.dataset.pubType===activeType)&&(!q||norm(it.textContent).indexOf(q)>-1);
+   it.style.display=ok?'':'none';if(ok)shown++;
+  });
+  groups.forEach(function(g){
+   var vis=g.items.some(function(i){return i.style.display!=='none'});
+   if(g.heading.tagName==='H3')g.heading.style.display=vis?'':'none';
+   g.link.style.display=vis?'':'none';
+   var c=g.items.filter(function(i){return i.style.display!=='none'}).length;
+   g.link.title=g.label+' ('+c+')';
+  });
+  document.querySelectorAll('h2[data-pub-cat]').forEach(function(h){
+   var n=h.nextElementSibling,vis=false;
+   while(n&&n.tagName!=='H2'){if(n.classList&&n.classList.contains('pub-list-item')&&n.style.display!=='none')vis=true;n=n.nextElementSibling}
+   h.style.display=vis?'':'none';
+  });
+  countEl.textContent=shown+' / '+allItems.length;
+  none.style.display=shown?'none':'block';
+ }
+ input.addEventListener('input',apply);apply();
+
+ function onScroll(){
+  var r=anchor.getBoundingClientRect();
+  var last=allItems[allItems.length-1].getBoundingClientRect();
+  var on=r.top<window.innerHeight*0.55&&last.bottom>120;
+  bar.classList.toggle('on',on);pill.classList.toggle('on',on);
+  var current=null;
+  groups.forEach(function(g){if(g.link.style.display!=='none'&&g.heading.getBoundingClientRect().top<window.innerHeight*0.45)current=g});
+  groups.forEach(function(g){g.link.classList.toggle('active',g===current)});
+  if(current)current.link.scrollIntoView({block:'nearest',inline:'nearest'});
+ }
+ window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);onScroll();
+});
+</script>
