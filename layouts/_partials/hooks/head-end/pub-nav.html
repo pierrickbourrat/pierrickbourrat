@@ -5,12 +5,22 @@
 <style>
 .pubnav{position:fixed;z-index:60;opacity:0;pointer-events:none;transform:translateY(-8px);transition:opacity .35s,transform .35s;font-family:inherit}
 .pubnav.on{opacity:1;pointer-events:auto;transform:none}
-.pubnav-bar{top:76px;left:50%;transform:translate(-50%,-8px);display:flex;gap:.45rem;align-items:center;max-width:min(94vw,860px);padding:.45rem .55rem;border-radius:9999px;background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border:1px solid rgba(120,120,130,.28);box-shadow:0 8px 30px rgba(0,0,0,.14)}
+.pubnav.idle{opacity:0;pointer-events:auto}
+.pubnav-bar{top:76px;left:50%;transform:translate(-50%,-8px);display:flex;gap:.45rem;align-items:center;max-width:min(96vw,1180px);padding:.45rem .55rem;border-radius:9999px;background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border:1px solid rgba(120,120,130,.28);box-shadow:0 8px 30px rgba(0,0,0,.14)}
 .pubnav-bar.on{transform:translate(-50%,0)}
 html.dark .pubnav-bar,html.dark .pubnav-pill{background:rgba(24,24,27,.62);border-color:rgba(255,255,255,.16);color:#fafafa}
-.pubnav-bar input{border:0;background:transparent;outline:0;font:inherit;font-size:.9rem;width:150px;color:inherit;padding:.25rem .4rem}
-.pubnav-types{display:flex;gap:.3rem;overflow-x:auto;scrollbar-width:none}
+.pubnav-bar input{border:0;background:transparent;outline:0;font:inherit;font-size:.9rem;width:130px;flex:none;color:inherit;padding:.25rem .4rem}
+.pubnav-types-wrap{position:relative;flex:1;min-width:0;display:flex;align-items:center;gap:.15rem}
+.pubnav-types{display:flex;gap:.3rem;overflow-x:auto;scrollbar-width:none;cursor:grab;padding:.1rem .2rem;scroll-behavior:smooth}
+.pubnav-types.dragging{cursor:grabbing;scroll-behavior:auto}
 .pubnav-types::-webkit-scrollbar{display:none}
+.pubnav-types.fade-l{-webkit-mask-image:linear-gradient(90deg,transparent,#000 28px);mask-image:linear-gradient(90deg,transparent,#000 28px)}
+.pubnav-types.fade-r{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+.pubnav-types.fade-l.fade-r{-webkit-mask-image:linear-gradient(90deg,transparent,#000 28px,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,transparent,#000 28px,#000 calc(100% - 28px),transparent)}
+.pubnav-arrow{flex:none;width:26px;height:26px;border-radius:9999px;border:1px solid rgba(120,120,130,.35);background:transparent;color:inherit;font:inherit;font-size:1rem;line-height:1;cursor:pointer;display:none;align-items:center;justify-content:center;padding:0}
+.pubnav-arrow.show{display:flex}
+.pubnav-arrow:disabled{opacity:.25;cursor:default}
+.pubnav-arrow:not(:disabled):hover{background:rgba(127,127,127,.18)}
 .pubnav-chip{flex:none;border:1px solid rgba(120,120,130,.35);background:transparent;color:inherit;border-radius:9999px;padding:.22rem .65rem;font:inherit;font-size:.8rem;cursor:pointer;white-space:nowrap}
 .pubnav-chip.active{background:#18181b;color:#fff;border-color:#18181b}
 html.dark .pubnav-chip.active{background:#fafafa;color:#18181b}
@@ -94,7 +104,7 @@ document.addEventListener('DOMContentLoaded',function(){
  types=types.filter(function(t){return t==='All'||allItems.some(function(i){return i.dataset.pubType===t})});
 
  var bar=document.createElement('div');bar.className='pubnav pubnav-bar';bar.setAttribute('role','search');
- bar.innerHTML='<input type="search" placeholder="Search publications…" aria-label="Search publications"><div class="pubnav-types"></div><span class="pubnav-count"></span>';
+ bar.innerHTML='<input type="search" placeholder="Search publications…" aria-label="Search publications"><div class="pubnav-types-wrap"><button class="pubnav-arrow" aria-label="Scroll filters left">‹</button><div class="pubnav-types"></div><button class="pubnav-arrow" aria-label="Scroll filters right">›</button></div><span class="pubnav-count"></span>';
  var typesEl=bar.querySelector('.pubnav-types'),input=bar.querySelector('input'),countEl=bar.querySelector('.pubnav-count');
  var activeType='All';
  types.forEach(function(t){
@@ -102,6 +112,26 @@ document.addEventListener('DOMContentLoaded',function(){
   b.onclick=function(){activeType=t;typesEl.querySelectorAll('.pubnav-chip').forEach(function(c){c.classList.remove('active')});b.classList.add('active');apply()};
   typesEl.appendChild(b);
  });
+ var arrows=bar.querySelectorAll('.pubnav-arrow');
+ function updateArrows(){
+  var max=typesEl.scrollWidth-typesEl.clientWidth,over=max>4;
+  arrows.forEach(function(a){a.classList.toggle('show',over)});
+  arrows[0].disabled=typesEl.scrollLeft<=2;arrows[1].disabled=typesEl.scrollLeft>=max-2;
+  typesEl.classList.toggle('fade-l',over&&typesEl.scrollLeft>2);
+  typesEl.classList.toggle('fade-r',over&&typesEl.scrollLeft<max-2);
+ }
+ arrows[0].onclick=function(){typesEl.scrollBy({left:-220,behavior:'smooth'})};
+ arrows[1].onclick=function(){typesEl.scrollBy({left:220,behavior:'smooth'})};
+ typesEl.addEventListener('scroll',updateArrows,{passive:true});
+ typesEl.addEventListener('wheel',function(e){
+  if(typesEl.scrollWidth<=typesEl.clientWidth)return;
+  var d=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY;
+  if(d){e.preventDefault();typesEl.scrollLeft+=d}
+ },{passive:false});
+ var drag=null;
+ typesEl.addEventListener('pointerdown',function(e){drag={x:e.clientX,left:typesEl.scrollLeft,moved:false};typesEl.classList.add('dragging')});
+ window.addEventListener('pointermove',function(e){if(!drag)return;var dx=e.clientX-drag.x;if(Math.abs(dx)>4)drag.moved=true;typesEl.scrollLeft=drag.left-dx});
+ window.addEventListener('pointerup',function(){if(drag&&drag.moved){var swallow=function(ev){ev.stopPropagation();ev.preventDefault();typesEl.removeEventListener('click',swallow,true)};typesEl.addEventListener('click',swallow,true);setTimeout(function(){typesEl.removeEventListener('click',swallow,true)},50)}drag=null;typesEl.classList.remove('dragging')});
  var pill=document.createElement('nav');pill.className='pubnav pubnav-pill';pill.setAttribute('aria-label','Publications by year');
  groups.forEach(function(g){
   g.heading.id=g.heading.id||('pub-year-'+g.label.toLowerCase());
@@ -140,20 +170,41 @@ document.addEventListener('DOMContentLoaded',function(){
  }
  input.addEventListener('input',apply);apply();
 
+ var inZone=false,idle=false,idleTimer=null,lastCurrent=null;
+ function filtering(){return activeType!=='All'||input.value.trim()!==''}
+ function held(){return filtering()||bar.matches(':hover')||pill.matches(':hover')||bar.contains(document.activeElement)}
+ function render(){
+  bar.classList.toggle('on',inZone&&!idle);pill.classList.toggle('on',inZone&&!idle);
+  bar.classList.toggle('idle',inZone&&idle);pill.classList.toggle('idle',inZone&&idle);
+ }
+ function scheduleHide(){
+  clearTimeout(idleTimer);
+  idleTimer=setTimeout(function(){if(inZone&&!held()){idle=true;render()}else scheduleHide()},2600);
+ }
+ function wake(){idle=false;render();scheduleHide()}
  function onScroll(){
   var r=anchor.getBoundingClientRect();
   var vis=allItems.filter(function(i){return i.style.display!=='none'});
   var last=vis.length?vis[vis.length-1].getBoundingClientRect():null;
   // While a type filter or search is active the bar must stay reachable
   // however short the filtered list is, or there is no way back to All.
-  var filtering=activeType!=='All'||input.value.trim()!=='';
-  var on=filtering||(r.top<window.innerHeight*0.55&&last&&last.bottom>120);
-  bar.classList.toggle('on',on);pill.classList.toggle('on',on);
+  inZone=filtering()||(r.top<window.innerHeight*0.55&&!!last&&last.bottom>120);
+  if(inZone)wake();else{clearTimeout(idleTimer);render()}
   var current=null;
   groups.forEach(function(g){if(g.link.style.display!=='none'&&g.heading.getBoundingClientRect().top<window.innerHeight*0.45)current=g});
   groups.forEach(function(g){g.link.classList.toggle('active',g===current)});
-  if(current)current.link.scrollIntoView({block:'nearest',inline:'nearest'});
+  if(current&&current!==lastCurrent){lastCurrent=current;current.link.scrollIntoView({block:'nearest',inline:'nearest'})}
+  updateArrows();
  }
- window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);onScroll();
+ [bar,pill].forEach(function(el){
+  el.addEventListener('mouseenter',wake);el.addEventListener('mouseleave',scheduleHide);
+  el.addEventListener('focusin',wake);el.addEventListener('focusout',scheduleHide);
+  el.addEventListener('touchstart',wake,{passive:true});
+ });
+ document.addEventListener('touchstart',function(){if(inZone)wake()},{passive:true});
+ document.addEventListener('mousemove',function(e){if(inZone&&(e.clientY<110||e.clientX>window.innerWidth-70))wake()},{passive:true});
+ window.addEventListener('scroll',onScroll,{passive:true});
+ window.addEventListener('resize',function(){onScroll();updateArrows()});
+ onScroll();updateArrows();
 });
 </script>
