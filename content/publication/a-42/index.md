@@ -89,7 +89,7 @@ categories: []
 
 
 url_preprint:
-url_pdf: "https://www.sciencedirect.com/science/article/pii/S0022519323000103"
+url_pdf:
 url_project:
 url_slides:
 url_video:

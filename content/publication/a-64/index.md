@@ -7,6 +7,8 @@ authors:
 - me
 date: '2026-12-18'
 display_year: 'forthcoming'
+show_date: false
+reading_time: false
 publication_types:
 - article-journal
 publication: '_Studies in History and Philosophy of Science_'
