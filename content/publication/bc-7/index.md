@@ -1,5 +1,5 @@
 ---
-title: "Some Personal Reflexions on Lloyd's Contributions in the Units of Selection Debate"
+title: "A reconstruction of Lloyd’s framework on Units of Selection"
 pub_category: "Book Chapters"
 pub_number: 7
 authors:
@@ -10,6 +10,6 @@ show_date: false
 reading_time: false
 publication_types:
 - book_section
-publication: 'In _Essays in Honor of Elisabeth Lloyd_'
+publication: 'In Ryan Ketcham and Michael R. Dietrich (Eds.), _Philosophy, Feminism, and Science: Critical Perspectives on the Work of Elisabeth A. Lloyd_'
 abstract: ''
 ---
