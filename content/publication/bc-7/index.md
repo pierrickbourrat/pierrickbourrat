@@ -4,7 +4,7 @@ pub_category: "Book Chapters"
 pub_number: 7
 authors:
 - me
-date: '2027-01-01'
+date: '2026-12-31'
 display_year: 'forthcoming'
 show_date: false
 reading_time: false
