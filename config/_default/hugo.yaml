@@ -13,7 +13,6 @@ baseURL: 'https://pierrickbourrat.com/'
 ############################
 
 defaultContentLanguage: en
-timeZone: 'Australia/Sydney'
 hasCJKLanguage: false
 defaultContentLanguageInSubdir: false
 removePathAccents: true
